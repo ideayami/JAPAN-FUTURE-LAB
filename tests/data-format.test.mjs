@@ -1,0 +1,56 @@
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import test from 'node:test';
+
+const DATA_FILES = [
+  'public/data/statistics/population.json',
+  'public/data/statistics/housing.json',
+  'public/data/statistics/transportation.json',
+];
+
+test('統計データJSONが仕様の形式を満たす', async () => {
+  for (const path of DATA_FILES) {
+    const dataset = JSON.parse(await readFile(path, 'utf8'));
+
+    for (const key of [
+      'datasetId',
+      'datasetName',
+      'category',
+      'publisher',
+      'sourceUrl',
+      'license',
+      'retrievedAt',
+      'updatedAt',
+      'description',
+      'observations',
+    ]) {
+      assert.ok(key in dataset, `${path}: ${key} がありません`);
+    }
+
+    assert.ok(Array.isArray(dataset.observations), `${path}: observations が配列ではありません`);
+
+    for (const obs of dataset.observations) {
+      // 欠損は null。サンプル段階では実在の統計値として表示しないため、
+      // status が sample の観測値に数値が入っていないことも確認する。
+      assert.ok(
+        obs.value === null || typeof obs.value === 'number',
+        `${path}: value は数値か null のはずです`,
+      );
+      if (obs.status === 'sample') {
+        assert.equal(
+          obs.value,
+          null,
+          `${path}: サンプルに数値を入れてはいけません（実在の統計値と誤認されるため）`,
+        );
+      }
+    }
+  }
+});
+
+test('GeoJSONがFeatureCollection形式である', async () => {
+  const geojson = JSON.parse(
+    await readFile('public/data/geography/prefectures.geojson', 'utf8'),
+  );
+  assert.equal(geojson.type, 'FeatureCollection');
+  assert.ok(Array.isArray(geojson.features));
+});
