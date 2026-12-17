@@ -8,4 +8,4 @@ ALLOWED_ORIGIN = "https://ideayami.github.io"
 [[d1_databases]]
 binding = "DB"
 database_name = "japan-future-lab"
-database_id = "REPLACE_WITH_D1_ID"
+database_id = "c6f5e43e-11a4-4283-a69a-3b09800daf6f"
