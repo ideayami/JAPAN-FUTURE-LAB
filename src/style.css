@@ -244,3 +244,50 @@ th {
 .map-swatch { width: 18px; height: 14px; border: 1px solid #475569; }
 .map-sources { font-size: 0.85rem; overflow-wrap: anywhere; }
 .map-link { color: inherit; }
+
+/* シミュレーションセクション（Claude原案 2026-12-17） */
+.simulation-section { max-width: 960px; margin: 0 auto; padding: 16px; }
+.simulation-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+.simulation-field { display: flex; flex-direction: column; gap: 4px; }
+.simulation-field[hidden] { display: none; }
+.simulation-input { font: inherit; padding: 6px 8px; min-width: 0; }
+.simulation-summary { margin: 12px 0; padding: 12px; border: 2px dashed #ea580c; border-radius: 6px; }
+.simulation-badge {
+  display: inline-block;
+  padding: 1px 10px;
+  border-radius: 999px;
+  background: #c2410c;
+  color: #fff;
+  font-size: 0.8rem;
+}
+.simulation-error { color: #dc2626; font-weight: 700; }
+.simulation-warning { padding: 12px; background: #fef3c7; color: #78350f; font-weight: 700; }
+.simulation-legend { display: flex; flex-wrap: wrap; gap: 16px; }
+.simulation-legend span::before {
+  content: '';
+  display: inline-block;
+  width: 28px;
+  margin-right: 6px;
+  vertical-align: middle;
+  border-top: 3px solid;
+}
+.simulation-key-actual::before { border-color: #2563eb; }
+.simulation-key-derived::before { border-color: #7c3aed; border-top-style: dotted !important; }
+.simulation-key-projection::before { border-color: #ea580c; border-top-style: dashed !important; }
+.simulation-chart { display: block; width: 100%; height: auto; }
+.simulation-grid { stroke: currentColor; stroke-opacity: 0.15; }
+.simulation-axis { fill: currentColor; font-size: 13px; }
+.simulation-line-actual { stroke: #2563eb; stroke-width: 2.5; }
+.simulation-line-derived { stroke: #7c3aed; stroke-width: 2.5; stroke-dasharray: 2 3; }
+.simulation-line-projection { fill: none; stroke: #ea580c; stroke-width: 2.5; stroke-dasharray: 8 6; }
+.simulation-dot-actual { fill: #2563eb; }
+.simulation-dot-derived { fill: #7c3aed; }
+.simulation-dot-projection { fill: #ea580c; }
+.simulation-note { font-size: 0.8rem; opacity: 0.8; }
+.simulation-table { width: 100%; border-collapse: collapse; }
+.simulation-table th,
+.simulation-table td { padding: 6px 8px; border-bottom: 1px solid rgb(128 128 128 / 30%); text-align: left; }
+.simulation-row-projection { background: rgb(234 88 12 / 10%); }
+.simulation-method,
+.simulation-sources { font-size: 0.9rem; margin-top: 24px; overflow-wrap: anywhere; }
+.simulation-link { color: inherit; }
