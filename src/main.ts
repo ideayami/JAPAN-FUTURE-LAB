@@ -4,6 +4,7 @@ import type { Dataset } from './data/types';
 import { renderStatistics } from './pages/statistics';
 import { renderMap, type PrefectureGeoJson } from './pages/map';
 import { renderSimulation } from './pages/simulation';
+import { renderCommunity } from './pages/community';
 
 const app = document.querySelector<HTMLDivElement>('#app');
 if (!app) {
@@ -52,11 +53,7 @@ app.innerHTML = `
     </section>
 
     <section id="community" class="panel">
-      <h2>課題・解決策コミュニティ</h2>
-      <p>
-        地域課題・解決策の投稿と議論の場です。投稿はAIによる一次チェックと通報・管理者確認を経て扱います。
-        （Phase 5で実装予定）
-      </p>
+      <div id="community-root"></div>
     </section>
 
     <section id="simulation" class="panel">
@@ -130,4 +127,9 @@ async function loadMap(datasets: Dataset[]): Promise<void> {
       error instanceof Error ? error.message : String(error)
     }`;
   }
+}
+
+const communityRoot = document.querySelector<HTMLDivElement>('#community-root');
+if (communityRoot) {
+  renderCommunity(communityRoot, 'https://japan-future-lab-api.ideayami1021-292.workers.dev');
 }
