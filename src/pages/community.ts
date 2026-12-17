@@ -222,7 +222,7 @@ function formView(apiBase: string): HTMLElement {
   const message = messageArea();
 
   form.append(
-    el('p', '', '投稿は管理者が承認するまで公開されません。承認後は誰でも閲覧できます。個人情報は書かないでください。'),
+    el('p', '', '投稿は管理者が承認するまで公開されません。確認のため、投稿内容を外部のAIサービスに入力してチェックする場合があります。承認後は誰でも閲覧できます。個人情報は書かないでください。'),
     el('p', '', '迷惑投稿対策のため、IPアドレスはハッシュ化して記録します。'),
     field('種別', type),
     field('タイトル（2〜80文字）', title),
@@ -273,6 +273,39 @@ function formView(apiBase: string): HTMLElement {
   return form;
 }
 
+
+const AI_RESULT_LABELS: Record<string, string> = { ok: '問題なし', warn: '注意', ng: '不適切' };
+
+function aiCheckView(raw: string): HTMLElement {
+  const box = el('div', 'community-ai');
+  let data: { result?: unknown; note?: unknown; checkedAt?: unknown } | null = null;
+  try {
+    data = JSON.parse(raw);
+  } catch {
+    // JSONでない場合は下で従来どおり表示する
+  }
+
+  const result = data?.result;
+  if (typeof result !== 'string' || !Object.hasOwn(AI_RESULT_LABELS, result)) {
+    box.append(el('p', 'community-card-meta',
+      `AIチェック：${raw === 'not_checked' ? '未実施' : raw}`));
+    return box;
+  }
+
+  box.classList.add(`community-ai-${result}`);
+  box.append(el('strong', '', `AIチェック：${AI_RESULT_LABELS[result]}（参考）`));
+  if (typeof data?.note === 'string' && data.note) {
+    box.append(el('p', 'community-card-body', data.note));
+  }
+  if (typeof data?.checkedAt === 'string') {
+    const date = new Date(data.checkedAt);
+    if (!Number.isNaN(date.getTime())) {
+      box.append(el('p', 'community-card-meta', `チェック日時：${date.toLocaleString('ja-JP')}`));
+    }
+  }
+  return box;
+}
+
 function adminView(apiBase: string): HTMLElement {
   const node = el('div');
   const token = el('input', 'community-input'); // トークンは保存しない
@@ -310,9 +343,10 @@ function adminView(apiBase: string): HTMLElement {
 
   const adminCard = (post: AdminPost): HTMLElement => {
     const card = postCard(post);
-    card.append(el('p', 'community-card-meta',
-      `#${post.id}／状態：${STATUS_LABELS[post.status]}／`
-      + `AIチェック：${post.aiCheck === 'not_checked' ? '未実施' : post.aiCheck}`));
+    card.append(
+      el('p', 'community-card-meta', `#${post.id}／状態：${STATUS_LABELS[post.status]}`),
+      aiCheckView(post.aiCheck),
+    );
     if (post.piiWarning) {
       card.append(el('p', 'community-warning', '注意：個人情報の可能性がある数字列が含まれます。'));
     }
