@@ -4,6 +4,7 @@ import test from 'node:test';
 
 const DATA_FILES = [
   'public/data/statistics/population.json',
+  'public/data/statistics/aging.json',
   'public/data/statistics/housing.json',
   'public/data/statistics/transportation.json',
 ];
