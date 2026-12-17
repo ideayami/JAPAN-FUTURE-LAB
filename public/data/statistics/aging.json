@@ -1,0 +1,8896 @@
+{
+  "datasetId": "aging-rate-prefecture",
+  "datasetName": "都道府県別高齢化率（65歳以上割合）",
+  "category": "人口",
+  "publisher": "総務省統計局（統計ダッシュボード）",
+  "sourceUrl": "https://dashboard.e-stat.go.jp/",
+  "license": "公共データ利用規約（第1.0版）（PDL1.0）",
+  "retrievedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "description": "統計ダッシュボード（https://dashboard.e-stat.go.jp/）を加工してJAPAN FUTURE LABが作成。系列コード: 0201010010000020030（総人口に占める割合（65歳以上））。出典統計: 人口推計。総人口に占める65歳以上人口の割合です。更新日は本ファイルの作成日です。このサービスは、統計ダッシュボードのAPI機能を使用していますが、サービスの内容は総務省統計局によって保証されたものではありません。",
+  "observations": [
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 21.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 19.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 19.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 19.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 16.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 17.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 18.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 16.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 21.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 21,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 17.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 21.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 18.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 18.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 19.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 19.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 19.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2005,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 16.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 21.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 17.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 18.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 19.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 17.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 21.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 21.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 21.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 17.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 18.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 19.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 21.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2006,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 16.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 21,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 21.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 18.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 19.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 19.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 18.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 18.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 19.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 21.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 21.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 21.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 21,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2007,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 16.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 21.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 21.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 21.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 19.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 19.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 19.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 19.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 21.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 21.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2008,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 17.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 21.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 21,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 19.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2009,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 17.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 21.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2010,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 17.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2011,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 17.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 21.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 21.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 21.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 21.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2012,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 17.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 21.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2013,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 18.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2014,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 19,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2015,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 19.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2016,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 35.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2017,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 20.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 36.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2018,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 21.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 36.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 35,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2019,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 37.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 35.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2020,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 38.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 35,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 35.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2021,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 38.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 35.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 35,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 36.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2022,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 35.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 35,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 39,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 35.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 35,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 35.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 35.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 36.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2023,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 23.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 35.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 35.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 39.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 35.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 25.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 29.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 35.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 35.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 35.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 36.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2024,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 36.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 36.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 40.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 36.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.4,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 22.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 26,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 27.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 33.1,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 35.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 31.6,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 30.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 35.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 36.2,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 35.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 37,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 28.8,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 35.3,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 32.9,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.5,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 34.7,
+      "unit": "%",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2025,
+      "indicator": "高齢化率（65歳以上割合）",
+      "value": 24.5,
+      "unit": "%",
+      "status": "actual"
+    }
+  ]
+}
