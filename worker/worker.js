@@ -243,6 +243,27 @@ async function moderate(id, action, env) {
         .bind(now, id).run();
     return json(env, { ok: true, status: rule.to });
 }
+async function recordAiCheck(id, request, env) {
+    const data = await readJson(request);
+    const result = data.result;
+    if (result !== 'ok' && result !== 'warn' && result !== 'ng') {
+        throw new HttpError(400, "resultは 'ok'、'warn'、'ng' のいずれかです。");
+    }
+    if (typeof data.note !== 'string')
+        throw new HttpError(400, 'noteは文字列で指定してください。');
+    const note = textField(data.note, 'note', 0, 500);
+    if (inspectPersonalInfo(note).reject) {
+        throw new HttpError(422, 'noteに電話番号やメールアドレスらしき文字列は含められません。');
+    }
+    const aiCheck = { result, note, checkedAt: new Date().toISOString() };
+    const updated = await env.DB.prepare('UPDATE posts SET ai_check = ? WHERE id = ?')
+        .bind(JSON.stringify(aiCheck), id)
+        .run();
+    if (updated.meta.changes === 0)
+        throw new HttpError(404, '対象の投稿がありません。');
+    // 投稿の公開状態(status)は変更しない。公開の判断は管理者が行う。
+    return json(env, { ok: true, aiCheck });
+}
 async function route(request, env, ctx) {
     const url = new URL(request.url);
     const path = url.pathname.replace(/\/$/, '');
@@ -268,6 +289,9 @@ async function route(request, env, ctx) {
         const action = /^\/api\/admin\/posts\/(\d+)\/(approve|reject|hide)$/.exec(path);
         if (action && method === 'POST')
             return moderate(Number(action[1]), action[2], env);
+        const aiCheck = /^\/api\/admin\/posts\/(\d+)\/ai-check$/.exec(path);
+        if (aiCheck && method === 'POST')
+            return recordAiCheck(Number(aiCheck[1]), request, env);
     }
     throw new HttpError(404, 'APIが見つかりません。');
 }
