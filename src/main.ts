@@ -2,6 +2,7 @@ import './style.css';
 import { renderHeader } from './components/header';
 import type { Dataset } from './data/types';
 import { renderStatistics } from './pages/statistics';
+import { renderMap, type PrefectureGeoJson } from './pages/map';
 
 const app = document.querySelector<HTMLDivElement>('#app');
 if (!app) {
@@ -42,8 +43,7 @@ app.innerHTML = `
     </section>
 
     <section id="map" class="panel">
-      <h2>日本地図</h2>
-      <p>都道府県別の人口・高齢化率・地域課題を表示します。（Phase 3で実装予定）</p>
+      <div id="map-root" aria-live="polite">日本地図を読み込んでいます…</div>
     </section>
 
     <section id="statistics" class="panel">
@@ -109,6 +109,7 @@ async function loadStatistics(): Promise<void> {
     return;
   }
   renderStatistics(container, datasets);
+  void loadMap(datasets);
   if (failures.length > 0) {
     const note = document.createElement('p');
     note.textContent = `一部のデータセットを読み込めませんでした: ${failures.join(' / ')}`;
@@ -117,3 +118,18 @@ async function loadStatistics(): Promise<void> {
 }
 
 void loadStatistics();
+
+async function loadMap(datasets: Dataset[]): Promise<void> {
+  const container = document.querySelector<HTMLDivElement>('#map-root');
+  if (!container) return;
+  try {
+    const response = await fetch('./data/geography/prefectures.geojson');
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const geojson = (await response.json()) as PrefectureGeoJson;
+    renderMap(container, datasets, geojson);
+  } catch (error) {
+    container.textContent = `日本地図の読み込みに失敗しました: ${
+      error instanceof Error ? error.message : String(error)
+    }`;
+  }
+}
