@@ -119,7 +119,7 @@ function textField(value: unknown, label: string, min: number, max: number): str
   if (value !== undefined && value !== null && typeof value !== 'string') {
     throw new HttpError(400, `${label}が不正です。`);
   }
-  const text = (value ?? '').replace(/\r\n?/g, '\n').trim();
+  const text = ((value ?? '') as string).replace(/\r\n?/g, '\n').trim();
   const length = [...text].length;
   if (length < min || length > max) {
     throw new HttpError(400, `${label}は${min}〜${max}文字で入力してください。`);
