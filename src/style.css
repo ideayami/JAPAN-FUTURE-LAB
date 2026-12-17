@@ -164,3 +164,52 @@ th {
   text-align: center;
   font-size: 0.92rem;
 }
+
+/* 統計データセクション（Claude原案 2026-12-17） */
+.statistics-section { max-width: 960px; margin: 0 auto; padding: 16px; }
+.statistics-controls { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; }
+.statistics-control { display: flex; align-items: center; gap: 8px; }
+.statistics-select { font: inherit; padding: 4px 8px; max-width: 70vw; }
+.statistics-warning {
+  padding: 12px;
+  border: 2px solid #b45309;
+  border-radius: 6px;
+  background: #fef3c7;
+  color: #78350f;
+  font-weight: 700;
+}
+.statistics-meta { margin-bottom: 16px; font-size: 0.9rem; }
+.statistics-meta-list { display: grid; grid-template-columns: max-content 1fr; gap: 4px 16px; }
+.statistics-meta-list dt { font-weight: 700; }
+.statistics-meta-list dd { margin: 0; overflow-wrap: anywhere; }
+.statistics-link { color: inherit; }
+.statistics-badges { display: inline-flex; flex-wrap: wrap; gap: 4px; }
+.statistics-badge {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  white-space: nowrap;
+  color: #fff;
+}
+.statistics-badge-actual { background: #166534; }
+.statistics-badge-assumption { background: #6b21a8; }
+.statistics-badge-estimate { background: #1d4ed8; }
+.statistics-badge-ai-reference { background: #9d174d; }
+.statistics-badge-sample { background: #92400e; }
+.statistics-table-wrapper { overflow-x: auto; }
+.statistics-table { width: 100%; border-collapse: collapse; }
+.statistics-caption { text-align: left; padding: 8px 0; font-weight: 700; }
+.statistics-table th,
+.statistics-table td {
+  padding: 6px 8px;
+  border-bottom: 1px solid rgb(128 128 128 / 30%);
+  text-align: left;
+  white-space: nowrap;
+}
+.statistics-table .statistics-rank,
+.statistics-table .statistics-value { text-align: right; font-variant-numeric: tabular-nums; }
+.statistics-missing { opacity: 0.7; font-style: italic; }
+.statistics-bar-cell { width: 40%; min-width: 120px; }
+.statistics-bar-track { height: 12px; background: rgb(128 128 128 / 18%); border-radius: 3px; }
+.statistics-bar { height: 100%; background: #2563eb; border-radius: 3px; }
