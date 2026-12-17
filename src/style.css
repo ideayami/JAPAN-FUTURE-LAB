@@ -213,3 +213,34 @@ th {
 .statistics-bar-cell { width: 40%; min-width: 120px; }
 .statistics-bar-track { height: 12px; background: rgb(128 128 128 / 18%); border-radius: 3px; }
 .statistics-bar { height: 100%; background: #2563eb; border-radius: 3px; }
+
+/* 日本地図セクション（Claude原案 2026-12-17） */
+.map-section { max-width: 960px; margin: 0 auto; padding: 16px; }
+.map-controls { display: flex; flex-wrap: wrap; gap: 12px; }
+.map-control { display: flex; align-items: center; gap: 8px; }
+.map-select { font: inherit; padding: 4px 8px; max-width: 70vw; }
+.map-warning {
+  padding: 12px;
+  border: 2px solid #b45309;
+  background: #fef3c7;
+  color: #78350f;
+  font-weight: 700;
+}
+.map-info { min-height: 3em; font-weight: 700; }
+.map-svg { display: block; width: 100%; height: auto; }
+.map-inset { fill: none; stroke: currentColor; stroke-opacity: 0.4; }
+.map-inset-label { fill: currentColor; font-size: 18px; }
+.map-area {
+  stroke: #475569;
+  stroke-width: 0.6;
+  vector-effect: non-scaling-stroke;
+  cursor: pointer;
+}
+.map-area:hover,
+.map-area:focus-visible,
+.map-selected { stroke: #f59e0b; stroke-width: 2.5; outline: none; }
+.map-legend { display: flex; flex-wrap: wrap; gap: 8px 16px; padding: 0; list-style: none; }
+.map-legend-item { display: flex; align-items: center; gap: 6px; }
+.map-swatch { width: 18px; height: 14px; border: 1px solid #475569; }
+.map-sources { font-size: 0.85rem; overflow-wrap: anywhere; }
+.map-link { color: inherit; }
