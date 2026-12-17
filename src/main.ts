@@ -3,6 +3,7 @@ import { renderHeader } from './components/header';
 import type { Dataset } from './data/types';
 import { renderStatistics } from './pages/statistics';
 import { renderMap, type PrefectureGeoJson } from './pages/map';
+import { renderSimulation } from './pages/simulation';
 
 const app = document.querySelector<HTMLDivElement>('#app');
 if (!app) {
@@ -59,12 +60,7 @@ app.innerHTML = `
     </section>
 
     <section id="simulation" class="panel">
-      <h2>シミュレーション</h2>
-      <p>
-        人口変化・少子高齢化・地域経済・住宅需要・交通需要・地域活性化・政策による変化を試算します。
-        実際の統計データ、利用者の仮定、計算による推計値、AIによる参考分析は区別して表示します。
-        （Phase 4で実装予定）
-      </p>
+      <div id="simulation-root" aria-live="polite">シミュレーションを読み込んでいます…</div>
     </section>
 
     <section id="method" class="panel">
@@ -110,6 +106,8 @@ async function loadStatistics(): Promise<void> {
   }
   renderStatistics(container, datasets);
   void loadMap(datasets);
+  const simRoot = document.querySelector<HTMLDivElement>('#simulation-root');
+  if (simRoot) renderSimulation(simRoot, datasets);
   if (failures.length > 0) {
     const note = document.createElement('p');
     note.textContent = `一部のデータセットを読み込めませんでした: ${failures.join(' / ')}`;
