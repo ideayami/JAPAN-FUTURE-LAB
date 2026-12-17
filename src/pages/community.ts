@@ -379,6 +379,30 @@ function adminView(apiBase: string): HTMLElement {
     } else {
       act('承認して公開', 'approve');
     }
+    // AIチェック結果の記録欄（判定とメモを保存する）
+    const aiResult = selectOf([
+      ['ok', '問題なし'], ['warn', '注意'], ['ng', '不適切'],
+    ]);
+    const aiNote = el('input', 'community-input');
+    aiNote.maxLength = 500;
+    aiNote.placeholder = 'AIチェックのメモ（任意）';
+    const aiSave = button('AIチェック結果を保存', async () => {
+      aiSave.disabled = true;
+      try {
+        await api(`${apiBase}/api/admin/posts/${post.id}/ai-check`, {
+          method: 'POST',
+          headers: { ...headers(), 'Content-Type': 'application/json' },
+          body: JSON.stringify({ result: aiResult.value, note: aiNote.value }),
+        });
+        await load(`#${post.id}のAIチェック結果を保存しました。`);
+      } catch (error) {
+        await load(`#${post.id}のAIチェック保存を確認できませんでした。${errorText(error)} `);
+      }
+    });
+    const aiForm = el('div', 'community-actions');
+    aiForm.append(aiResult, aiNote, aiSave);
+    card.append(aiForm);
+
     card.append(actions);
     return card;
   };
