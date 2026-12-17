@@ -5,6 +5,7 @@ import { renderStatistics } from './pages/statistics';
 import { renderMap, type PrefectureGeoJson } from './pages/map';
 import { renderSimulation } from './pages/simulation';
 import { renderCommunity } from './pages/community';
+import { renderMethod } from './pages/method';
 
 const app = document.querySelector<HTMLDivElement>('#app');
 if (!app) {
@@ -61,13 +62,7 @@ app.innerHTML = `
     </section>
 
     <section id="method" class="panel">
-      <h2>データ・算出方法</h2>
-      <ul>
-        <li>データの出典・更新日・利用条件をデータセットごとに明記します。</li>
-        <li>欠損値は0ではなく「データなし」として扱います。</li>
-        <li>推計値を実際の統計値のように表示しません。</li>
-        <li>開発方針とデータの出典も公開します。</li>
-      </ul>
+      <div id="method-root" aria-live="polite">データ・算出方法を読み込んでいます…</div>
     </section>
   </main>
   <footer class="site-footer">
@@ -105,6 +100,8 @@ async function loadStatistics(): Promise<void> {
   void loadMap(datasets);
   const simRoot = document.querySelector<HTMLDivElement>('#simulation-root');
   if (simRoot) renderSimulation(simRoot, datasets);
+  const methodRoot = document.querySelector<HTMLDivElement>('#method-root');
+  if (methodRoot) renderMethod(methodRoot, datasets);
   if (failures.length > 0) {
     const note = document.createElement('p');
     note.textContent = `一部のデータセットを読み込めませんでした: ${failures.join(' / ')}`;
