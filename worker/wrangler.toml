@@ -1,0 +1,11 @@
+name = "japan-future-lab-api"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+[vars]
+ALLOWED_ORIGIN = "https://ideayami.github.io"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "japan-future-lab"
+database_id = "REPLACE_WITH_D1_ID"
