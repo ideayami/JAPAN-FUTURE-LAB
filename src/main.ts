@@ -1,7 +1,7 @@
 import './style.css';
 import { renderHeader } from './components/header';
-import { STATUS_LABELS, type Dataset } from './data/types';
-import { formatValue } from './utils/format';
+import type { Dataset } from './data/types';
+import { renderStatistics } from './pages/statistics';
 
 const app = document.querySelector<HTMLDivElement>('#app');
 if (!app) {
@@ -47,12 +47,7 @@ app.innerHTML = `
     </section>
 
     <section id="statistics" class="panel">
-      <h2>統計データ</h2>
-      <p>
-        人口・住宅・交通・経済・教育・医療福祉の統計データを、地域別比較と年次推移で表示します。
-        現在はデータ形式の確認用サンプルを表示しています。サンプルの数値は実在の統計値ではありません。
-      </p>
-      <div id="dataset-sample" aria-live="polite">サンプルデータを読み込んでいます…</div>
+      <div id="statistics-root" aria-live="polite">統計データを読み込んでいます…</div>
     </section>
 
     <section id="community" class="panel">
@@ -87,57 +82,38 @@ app.innerHTML = `
   </footer>
 `;
 
-function escapeHtml(text: string): string {
-  return text
-    .replaceAll('&', '&amp;')
-    .replaceAll('<', '&lt;')
-    .replaceAll('>', '&gt;')
-    .replaceAll('"', '&quot;');
-}
+const DATASET_FILES = [
+  './data/statistics/population.json',
+  './data/statistics/aging.json',
+];
 
-async function renderSampleDataset(): Promise<void> {
-  const container = document.querySelector<HTMLDivElement>('#dataset-sample');
+async function loadStatistics(): Promise<void> {
+  const container = document.querySelector<HTMLDivElement>('#statistics-root');
   if (!container) return;
 
-  try {
-    const response = await fetch('./data/statistics/population.json');
-    if (!response.ok) {
-      throw new Error(`HTTP ${response.status}`);
+  const datasets: Dataset[] = [];
+  const failures: string[] = [];
+  for (const path of DATASET_FILES) {
+    try {
+      const response = await fetch(path);
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      datasets.push((await response.json()) as Dataset);
+    } catch (error) {
+      // 読み込み失敗を成功したことにせず、正直に表示する。
+      failures.push(`${path}: ${error instanceof Error ? error.message : String(error)}`);
     }
-    const dataset = (await response.json()) as Dataset;
-    const rows = dataset.observations
-      .map(
-        (obs) => `
-          <tr>
-            <td>${escapeHtml(obs.areaName)}</td>
-            <td>${obs.year}</td>
-            <td>${escapeHtml(obs.indicator)}</td>
-            <td>${escapeHtml(formatValue(obs.value, obs.unit))}</td>
-            <td>${escapeHtml(STATUS_LABELS[obs.status])}</td>
-          </tr>`,
-      )
-      .join('');
+  }
 
-    container.innerHTML = `
-      <h3>${escapeHtml(dataset.datasetName)}</h3>
-      <p>${escapeHtml(dataset.description)}</p>
-      <table>
-        <thead>
-          <tr><th>地域</th><th>年</th><th>指標</th><th>値</th><th>区分</th></tr>
-        </thead>
-        <tbody>${rows}</tbody>
-      </table>
-      <p class="dataset-meta">
-        出典: ${escapeHtml(dataset.publisher)} ／ 利用条件: ${escapeHtml(dataset.license)}
-        ／ 取得日: ${escapeHtml(dataset.retrievedAt)} ／ 更新日: ${escapeHtml(dataset.updatedAt)}
-      </p>
-    `;
-  } catch (error) {
-    // 読み込み失敗を成功したことにせず、正直に表示する。
-    container.textContent = `サンプルデータの読み込みに失敗しました: ${
-      error instanceof Error ? error.message : String(error)
-    }`;
+  if (datasets.length === 0) {
+    container.textContent = `統計データの読み込みに失敗しました: ${failures.join(' / ')}`;
+    return;
+  }
+  renderStatistics(container, datasets);
+  if (failures.length > 0) {
+    const note = document.createElement('p');
+    note.textContent = `一部のデータセットを読み込めませんでした: ${failures.join(' / ')}`;
+    container.append(note);
   }
 }
 
-void renderSampleDataset();
+void loadStatistics();
