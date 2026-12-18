@@ -140,7 +140,7 @@ export function renderMethod(container: HTMLElement, datasets: Dataset[]): void 
       '無料運用の条件',
       bulletList([
         '有料APIと有料ライブラリは使用しません。',
-        'サイトはGitHub Pages、投稿の保存はCloudflare WorkersとD1の無料枠で運用します。',
+        'サイトと投稿の保存は、無料枠の範囲で運用します。',
         '無料枠を超えた場合、投稿や一覧表示などの機能は、枠が回復するか対応するまで停止します。',
       ]),
     ),
