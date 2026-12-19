@@ -153,8 +153,11 @@ function listView(apiBase: string): { node: HTMLElement; reload: () => void } {
   const type = selectOf([['', 'すべて'], ['problem', '課題'], ['solution', '解決策']]);
   const area = selectOf([['', 'すべて'], ...PREFECTURES]);
   const category = selectOf([['', 'すべて'], ...CATEGORIES.map((c): [string, string] => [c, c])]);
+  const keyword = el('input');
+  keyword.type = 'search';
+  keyword.placeholder = 'タイトル・本文のキーワード';
   const filters = el('div', 'community-filters');
-  filters.append(field('種別', type), field('都道府県', area), field('カテゴリ', category));
+  filters.append(field('種別', type), field('都道府県', area), field('カテゴリ', category), field('キーワード', keyword));
   const message = messageArea();
   const list = el('div');
   let page = 1;
@@ -172,8 +175,13 @@ function listView(apiBase: string): { node: HTMLElement; reload: () => void } {
     try {
       const data = await api<{ posts: Post[]; hasMore: boolean }>(`${apiBase}/api/posts?${query}`);
       if (current !== sequence) return; // 古い応答は捨てる
-      message.show(data.posts.length === 0 ? '公開されている投稿はありません。' : '');
-      list.append(...data.posts.map((post) => {
+      const q = keyword.value.trim();
+      const visible = q === '' ? data.posts : data.posts.filter((post) =>
+        post.title.includes(q) || post.body.includes(q));
+      message.show(visible.length === 0
+        ? '条件に合う公開投稿はありません。'
+        : `${visible.length}件を表示しています。`);
+      list.append(...visible.map((post) => {
         const card = postCard(post);
         card.append(reportBox(apiBase, post.id));
         return card;
@@ -193,6 +201,7 @@ function listView(apiBase: string): { node: HTMLElement; reload: () => void } {
   for (const select of [type, area, category]) {
     select.addEventListener('change', () => { page = 1; void load(); });
   }
+  keyword.addEventListener('input', () => { page = 1; void load(); });
   node.append(filters, button('再読み込み', () => void load()), message.node, list, pager);
   return { node, reload: () => void load() };
 }
