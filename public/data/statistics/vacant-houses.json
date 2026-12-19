@@ -1,0 +1,4243 @@
+{
+  "datasetId": "vacant-houses-prefecture",
+  "datasetName": "都道府県別空き家数",
+  "category": "住宅",
+  "publisher": "総務省統計局（統計ダッシュボード）",
+  "sourceUrl": "https://dashboard.e-stat.go.jp/",
+  "license": "公共データ利用規約（第1.0版）（PDL1.0）",
+  "retrievedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "description": "統計ダッシュボード（https://dashboard.e-stat.go.jp/）を加工してJAPAN FUTURE LABが作成。系列コード: 0801010101000010040（空き家数）。出典統計: 社会・人口統計体系。空き家数です。値がない年は「データなし」と表示し、0とは扱いません。更新日は本ファイルの作成日です。このサービスは、統計ダッシュボードのAPI機能を使用していますが、サービスの内容は総務省統計局によって保証されたものではありません。",
+  "observations": [
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 118100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 21200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 19400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 33100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 16100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 14100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 28400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 42900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 36100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 34800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 118500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 119900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 341800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 154200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 32500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 16100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 23000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 13600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 14000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 47300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 38400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 80100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 167100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 35100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 28500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 62700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 279100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 139200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 25700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 31700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 9300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 13100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 43700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 66400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 35300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 17600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 25600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 35500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 23000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 105100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 9300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 26800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 28800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 26100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 20900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 38200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1978,
+      "indicator": "空き家数",
+      "value": 21800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 166500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 31000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 29200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 42800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 21500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 18700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 36800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 52800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 41900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 42300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 138900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 154400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 395200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 182300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 43500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 20000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 26500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 16200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 24700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 72600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 48600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 94000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 184600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 44100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 28800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 85800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 327600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 173100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 30800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 38500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 14600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 16100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 51800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 80100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 41700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 25000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 27600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 48300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 33700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 132300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 12800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 33200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 36900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 31900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 26700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 54700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1983,
+      "indicator": "空き家数",
+      "value": 20800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 220300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 44200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 38000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 55800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 27800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 18300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 51400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 74000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 54300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 58200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 157900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 159800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 411100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 195700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 57100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 22600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 33300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 19100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 35100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 83000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 55900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 108900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 210900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 54600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 31700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 98900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 364200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 195800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 38900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 49600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 18500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 19200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 73100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 100500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 53900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 30000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 34800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 60000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 43200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 170400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 16700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 50500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 49100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 42600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 34300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 80900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1988,
+      "indicator": "空き家数",
+      "value": 36200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 230400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 51000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 40200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 72600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 29300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 20700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 53500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 92600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 69700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 73800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 197900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 203900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 527100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 271200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 60900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 27000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 37500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 20600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 41200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 94700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 62000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 121200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 228900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 59800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 38900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 99800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 369400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 202000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 46100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 50800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 19500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 22600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 65100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 117800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 56300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 36700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 39400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 67500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 48500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 172500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 18300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 48900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 57800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 44500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 37900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 83800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1993,
+      "indicator": "空き家数",
+      "value": 43700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 273400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 58500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 51100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 98600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 37200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 27800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 72000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 129400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 88600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 92600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 257400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 294700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 624400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 349100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 76000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 37100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 47600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 28100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 52300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 129800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 84800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 165700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 298900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 84800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 50200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 135100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 501300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 299100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 64200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 62600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 23100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 28100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 100200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 156600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 70500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 40800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 49800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 71500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 46100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 199100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 24700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 64500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 68100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 58800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 48300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 89400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1998,
+      "indicator": "空き家数",
+      "value": 52100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 303800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 70100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 60800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 106300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 44200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 40000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 96200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 146700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 103700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 108900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 273100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 321900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 665400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 391600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 92100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 47300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 63500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 38300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 73600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 148900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 101900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 201000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 333400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 101200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 63800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 153100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 603300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 313600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 75700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 80400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 30000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 31500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 104200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 171600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 82200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 46100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 58400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 88900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 52500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 242600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 28400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 74500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 81400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 65700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 53500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 106400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2003,
+      "indicator": "空き家数",
+      "value": 51800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 374400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 84700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 77300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 138400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 55300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 47500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 105000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 178400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 126300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 123100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 322600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 355900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 750300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 428600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 112800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 52200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 72700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 46700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 80900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 183000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 117900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 226800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 343600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 104600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 73300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 167000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 625100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 336200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 86400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 83700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 38000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 44200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 128300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 198300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 104600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 56500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 71400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 102800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 62600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 324600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 35700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 88800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 102800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 77200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 62900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 129900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2008,
+      "indicator": "空き家数",
+      "value": 58400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 388200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 81200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 76300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 96900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 56600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 46100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 91800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 184700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 143400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 150100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 355000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 367200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 817100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 486700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 132000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 56200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 76900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 43000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 92900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 194000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 133400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 270900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 422000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 128500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 77800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 175300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 678800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 356500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 84500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 86000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 35900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 44800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 140100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 221300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 114400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 64000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 80900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 123400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 69800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 316800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 43300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 101800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 114800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 89900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 74200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 147300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2013,
+      "indicator": "空き家数",
+      "value": 62400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 379800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 88700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 93500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 130500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 60800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 54200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 123500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 197200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 160700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 158300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 346200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 382500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 809900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 484700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 146200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 60000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 77800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 45000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 90000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 197300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 139800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 281600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 393800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 129600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 81200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 171800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 709400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 360200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 87200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 98400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 39900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 48300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 142500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 215600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 126800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 74100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 88200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 129800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 74600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 328600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 50500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 101500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 111900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 97700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 84200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 167000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2018,
+      "indicator": "空き家数",
+      "value": 67900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 451900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 98800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 100400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 140300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 69500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 61700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 131000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 196200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 163700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 161300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 330400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 394100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 896500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 467100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 155300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 69700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 86400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 53100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 87200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 208500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 148400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 296300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 433000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 142700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 81600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 180400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 701900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 386900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 93600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 105300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 41300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 54600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 157200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 231400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 140700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 83000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 91500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 145600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 78700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 335300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 53300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 113000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 127100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 115500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 90700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 184200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2023,
+      "indicator": "空き家数",
+      "value": 65400,
+      "unit": "戸",
+      "status": "actual"
+    }
+  ]
+}

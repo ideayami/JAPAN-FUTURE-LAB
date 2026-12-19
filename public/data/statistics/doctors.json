@@ -1,0 +1,9319 @@
+{
+  "datasetId": "doctors-prefecture",
+  "datasetName": "都道府県別医師数",
+  "category": "医療福祉",
+  "publisher": "総務省統計局（統計ダッシュボード）",
+  "sourceUrl": "https://dashboard.e-stat.go.jp/",
+  "license": "公共データ利用規約（第1.0版）（PDL1.0）",
+  "retrievedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "description": "統計ダッシュボード（https://dashboard.e-stat.go.jp/）を加工してJAPAN FUTURE LABが作成。系列コード: 1505040000000010000（医師数）。出典統計: 医師・歯科医師・薬剤師統計。医師・歯科医師・薬剤師統計による医師数です。値がない年は「データなし」と表示し、0とは扱いません。更新日は本ファイルの作成日です。このサービスは、統計ダッシュボードのAPI機能を使用していますが、サービスの内容は総務省統計局によって保証されたものではありません。",
+  "observations": [
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 7178,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 1871,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 1896,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 3133,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 1539,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 1522,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 2545,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 2555,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 2351,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 2535,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 4565,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 4562,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 22197,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 9084,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 3069,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 1538,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 2256,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 924,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 959,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 2589,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 2260,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 3991,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 8027,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 2271,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 1362,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 4855,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 14213,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 7626,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 1503,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 1641,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 1182,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 1176,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 3428,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 4352,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 2429,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 1657,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 1459,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 2187,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 1407,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 8508,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 1222,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 2736,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 2999,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 1692,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 1397,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 2423,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1982,
+      "indicator": "医師数",
+      "value": 1081,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 7683,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 1938,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 1989,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 3341,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 1597,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 1616,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 2713,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 2822,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 2549,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 2667,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 5121,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 4959,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 24767,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 9706,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 3229,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 1681,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 2357,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 1102,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 1075,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 2751,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 2394,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 4318,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 8660,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 2335,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 1556,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 5155,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 15054,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 8154,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 1722,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 1726,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 1242,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 1261,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 3579,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 4567,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 2578,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 1735,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 1676,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 2379,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 1536,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 9156,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 1377,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 2858,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 3180,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 1853,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 1512,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 2624,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1984,
+      "indicator": "医師数",
+      "value": 1251,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 8241,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 2000,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 2061,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 3450,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 1661,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 1712,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 2852,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 2967,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 2696,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 2821,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 5747,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 5424,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 25720,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 10352,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 3361,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 1829,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 2480,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 1182,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 1162,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 2921,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 2488,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 4611,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 9227,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 2462,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 1688,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 5475,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 15885,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 8489,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 1781,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 1841,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 1279,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 1375,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 3701,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 4794,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 2681,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 1787,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 1779,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 2523,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 1626,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 9491,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 1488,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 3043,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 3316,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 2013,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 1653,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 2830,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1986,
+      "indicator": "医師数",
+      "value": 1381,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 8780,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 2120,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 2124,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 3595,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 1724,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 1785,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 3025,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 3181,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 2829,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 2987,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 6017,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 5888,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 26670,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 11070,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 3494,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 1919,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 2484,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 1269,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 1217,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 3050,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 2705,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 4932,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 9714,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 2609,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 1774,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 5690,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 16467,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 8900,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 1977,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 1953,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 1332,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 1453,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 3880,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 5161,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 2833,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 1850,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 1965,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 2695,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 1731,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 9856,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 1582,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 3128,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 3574,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 2148,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 1775,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 3081,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1988,
+      "indicator": "医師数",
+      "value": 1665,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 9301,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 2269,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 2188,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 3727,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 1792,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 1874,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 3190,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 3327,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 2897,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 3167,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 6538,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 6333,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 27751,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 11646,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 3588,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 1993,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 2593,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 1353,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 1313,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 3155,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 2865,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 5207,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 10244,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 2735,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 1933,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 6008,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 16997,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 9272,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 2112,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 2025,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 1380,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 1494,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 4074,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 5494,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 2968,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 1915,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 2073,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 2865,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 1822,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 10372,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 1647,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 3302,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 3777,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 2253,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 1902,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 3231,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1990,
+      "indicator": "医師数",
+      "value": 1835,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 9716,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 2331,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 2239,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 3848,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 1883,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 1955,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 3295,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 3557,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 3111,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 3314,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 6828,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 6688,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 27829,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 12035,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 3695,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 2078,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 2688,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 1415,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 1387,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 3278,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 2985,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 5421,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 10739,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 2871,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 2008,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 6234,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 17593,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 9682,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 2216,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 2149,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 1402,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 1552,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 4157,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 5733,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 3116,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 1978,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 2167,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 2982,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 1871,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 10904,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 1664,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 3391,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 3987,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 2373,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 2002,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 3385,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1992,
+      "indicator": "医師数",
+      "value": 1972,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 10249,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 2377,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 2332,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 3996,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 1998,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 2132,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 3455,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 3653,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 3339,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 3478,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 7237,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 7262,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 29826,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 12736,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 3875,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 2157,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 2814,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 1469,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 1471,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 3493,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 3048,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 5701,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 11117,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 3014,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 2142,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 6444,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 18235,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 9732,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 2349,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 2189,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 1471,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 1655,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 4405,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 6004,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 3160,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 2070,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 2244,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 3094,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 1951,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 11609,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 1735,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 3486,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 4245,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 2403,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 2105,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 3502,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1994,
+      "indicator": "医師数",
+      "value": 2060,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 10656,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 2432,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 2392,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 4211,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 2087,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 2174,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 3531,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 3975,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 3510,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 3556,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 7734,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 7788,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 30719,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 13338,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 4047,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 2273,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 2852,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 1557,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 1574,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 3652,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 3215,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 5855,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 11779,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 3132,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 2242,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 6714,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 19440,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 10254,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 2441,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 2320,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 1526,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 1715,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 4513,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 6249,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 3245,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 2132,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 2330,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 3208,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 2014,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 12226,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 1810,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 3595,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 4322,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 2531,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 2194,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 3659,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1996,
+      "indicator": "医師数",
+      "value": 2189,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 10990,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 2487,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 2390,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 4350,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 2127,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 2220,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 3580,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 4087,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 3635,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 3805,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 8031,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 8140,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 31283,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 13778,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 4209,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 2338,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 3004,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 1636,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 1613,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 3816,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 3317,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 5946,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 12207,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 3268,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 2333,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 6925,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 20154,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 10576,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 2607,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 2382,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 1573,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 1747,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 4640,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 6427,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 3342,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 2188,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 2405,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 3294,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 2097,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 12575,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 1854,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 3638,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 4471,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 2694,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 2343,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 3791,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1998,
+      "indicator": "医師数",
+      "value": 2298,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 11540,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 2516,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 2469,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 4481,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 2155,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 2307,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 3686,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 4248,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 3782,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 3858,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 8447,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 8426,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 32157,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 14195,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 4270,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 2452,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 2809,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 1685,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 1679,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 3948,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 3476,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 6223,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 12637,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 3319,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 2498,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 7093,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 20586,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 10879,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 2706,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 2472,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 1615,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 1807,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 4673,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 6588,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 3488,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 2222,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 2482,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 3363,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 2128,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 12822,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 1910,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 3637,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 4585,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 2750,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 2440,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 3818,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2000,
+      "indicator": "医師数",
+      "value": 2465,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 11898,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 2564,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 2457,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 4620,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 2217,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 2383,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 3768,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 4312,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 3916,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 4071,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 8932,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 8843,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 32696,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 14503,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 4350,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 2521,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 2941,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 1699,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 1750,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 4102,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 3548,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 6467,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 13049,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 3377,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 2619,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 7245,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 20914,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 11223,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 2801,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 2548,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 1651,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 1850,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 4955,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 6743,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 3478,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 2261,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 2486,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 3432,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 2185,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 13228,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 1958,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 3747,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 4595,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 2885,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 2492,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 3890,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2002,
+      "indicator": "医師数",
+      "value": 2517,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 12201,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 2522,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 2499,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 4765,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 2239,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 2431,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 3750,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 4483,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 4030,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 4094,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 9454,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 9179,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 34463,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 15209,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 4400,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 2574,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 2981,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 1752,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 1710,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 4221,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 3614,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 6639,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 13295,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 3435,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 2755,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 7250,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 21563,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 11569,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 2923,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 2602,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 1709,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 1895,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 5051,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 6821,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 3578,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 2296,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 2542,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 3444,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 2197,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 13556,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 1985,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 3924,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 4584,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 2898,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 2538,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 3967,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2004,
+      "indicator": "医師数",
+      "value": 2784,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 12307,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 2561,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 2569,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 4915,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 2278,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 2452,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 3816,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 4609,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 4124,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 4216,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 10016,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 9662,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 35695,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 15743,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 4478,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 2645,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 2980,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 1768,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 1752,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 4354,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 3787,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 6727,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 14042,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 3487,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 2810,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 7719,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 22078,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 11953,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 2950,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 2647,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 1697,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 1939,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 5163,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 6740,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 3588,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 2350,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 2531,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 3399,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 2176,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 14063,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 2079,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 3977,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 4637,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 2904,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 2557,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 4023,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2006,
+      "indicator": "医師数",
+      "value": 2964,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 12447,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 2563,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 2594,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 5106,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 2307,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 2499,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 3905,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 4805,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 4246,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 4187,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 10393,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 10228,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 38079,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 16792,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 4482,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 2642,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 3028,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 1851,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 1845,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 4451,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 3869,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 6993,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 14420,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 3580,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 2900,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 7756,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 22650,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 12313,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 3018,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 2720,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 1711,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 1911,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 5317,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 6864,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 3630,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 2377,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 2590,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 3519,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 2184,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 14310,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 2154,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 4007,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 4706,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 2975,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 2602,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 4058,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2008,
+      "indicator": "医師数",
+      "value": 3115,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 12612,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 2636,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 2576,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 5235,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 2320,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 2589,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 3880,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 4954,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 4336,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 4354,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 10689,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 10584,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 39965,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 17676,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 4540,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 2635,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 3123,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 1922,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 1887,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 4604,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 4050,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 7165,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 15072,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 3685,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 2983,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 7968,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 23114,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 12641,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 3090,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 2712,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 1693,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 1900,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 5504,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 7112,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 3586,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 2388,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 2658,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 3503,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 2183,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 14630,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 2180,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 4062,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 4925,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 3064,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 2653,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 4135,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2010,
+      "indicator": "医師数",
+      "value": 3276,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 12853,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 2639,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 2603,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 5358,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 2308,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 2598,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 3685,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 5172,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 4301,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 4458,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 11143,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 11075,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 41498,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 18291,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 4580,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 2689,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 3245,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 1975,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 1909,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 4723,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 4147,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 7241,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 15550,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 3783,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 3048,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 8195,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 23878,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 13251,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 3132,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 2765,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 1745,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 1946,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 5618,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 7297,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 3662,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 2441,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 2705,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 3584,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 2224,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 15150,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 2206,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 4065,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 5035,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 3164,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 2709,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 4227,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2012,
+      "indicator": "医師数",
+      "value": 3397,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 12987,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 2681,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 2622,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 5407,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 2355,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 2606,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 3810,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 5188,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 4421,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 4509,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 11503,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 11735,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 43297,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 19036,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 4646,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 2656,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 3303,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 1982,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 1936,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 4786,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 4262,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 7466,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 15927,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 3942,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 3149,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 8516,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 24260,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 13461,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 3201,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 2791,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 1785,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 1947,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 5760,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 7453,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 3619,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 2463,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 2762,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 3679,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 2232,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 15660,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 2319,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 4170,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 5156,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 3177,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 2730,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 4300,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2014,
+      "indicator": "医師数",
+      "value": 3552,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 13309,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 2702,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 2631,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 5653,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 2384,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 2597,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 3888,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 5513,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 4498,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 4620,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 12172,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 12278,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 44136,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 19476,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 4698,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 2723,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 3405,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 2002,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 1990,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 4930,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 4358,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 7662,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 16410,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 4081,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 3270,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 8723,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 25003,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 13979,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 3407,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 2868,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 1805,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 1975,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 5975,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 7534,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 3615,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 2500,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 2813,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 3745,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 2276,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 15997,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 2377,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 4218,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 5230,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 3230,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 2754,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 4461,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2016,
+      "indicator": "医師数",
+      "value": 3609,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 13425,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 2712,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 2673,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 5792,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 2413,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 2614,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 3993,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 5682,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 4592,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 4654,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 12928,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 12586,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 45392,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 20254,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 4727,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 2808,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 3430,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 2057,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 2016,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 5035,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 4416,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 7948,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 16894,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 4159,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 3386,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 8847,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 25552,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 14463,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 3582,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 2915,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 1828,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 2050,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 6088,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 7609,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 3675,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 2552,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 2852,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 3773,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 2308,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 16310,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 2383,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 4300,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 5310,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 3283,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 2810,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 4545,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2018,
+      "indicator": "医師数",
+      "value": 3589,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 13731,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 2773,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 2700,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 5950,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 2444,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 2608,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 3958,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 5838,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 4773,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 4735,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 13604,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 13396,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 48072,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 21377,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 4803,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 2832,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 3486,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 2074,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 2101,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 5217,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 4580,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 8271,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 17842,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 4298,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 3496,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 9156,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 26431,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 15133,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 3810,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 2941,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 1871,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 2108,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 6290,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 7805,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 3682,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 2567,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 2886,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 3847,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 2305,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 16784,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 2445,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 4399,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 5415,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 3370,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 2879,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 4653,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2020,
+      "indicator": "医師数",
+      "value": 3887,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 13613,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 2795,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 2758,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 6140,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 2438,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 2625,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 4096,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 6029,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 4949,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 4657,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 13661,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 13521,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 48578,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 21421,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 4894,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 2889,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 3390,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 2132,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 2148,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 5290,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 4630,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 8535,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 18516,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 4395,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 3575,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 9067,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 26518,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 15602,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 3868,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 3010,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 1878,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 2153,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 6271,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 7870,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 3737,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 2478,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 2846,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 3888,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 2346,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 16722,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 2430,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 4424,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 5428,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 3459,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 2908,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 4668,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2022,
+      "indicator": "医師数",
+      "value": 4029,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 13633,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 2760,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 2749,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 6347,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 2417,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 2614,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 4333,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 5837,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 4806,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 4910,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 14323,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 13817,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 49166,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 22450,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 5005,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 2895,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 3453,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 2141,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 2226,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 5324,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 4732,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 8748,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 19081,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 4561,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 3681,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 8925,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 26680,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 15909,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 3971,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 2998,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 1832,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 2143,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 6140,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 7919,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 3740,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 2470,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 2886,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 3917,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 2215,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 16887,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 2263,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 4433,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 5165,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 3435,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 2961,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 4831,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2024,
+      "indicator": "医師数",
+      "value": 4043,
+      "unit": "人",
+      "status": "actual"
+    }
+  ]
+}
