@@ -5,6 +5,9 @@ import test from 'node:test';
 const DATA_FILES = [
   'public/data/statistics/population.json',
   'public/data/statistics/aging.json',
+  'public/data/statistics/births.json',
+  'public/data/statistics/vacant-houses.json',
+  'public/data/statistics/doctors.json',
   'public/data/statistics/housing.json',
   'public/data/statistics/transportation.json',
 ];

@@ -41,6 +41,36 @@ const DATASETS = [
     namePattern: /^総人口に占める割合\(65歳以上\)$/,
     note: '総人口に占める65歳以上人口の割合です。',
   },
+  {
+    file: 'births.json',
+    datasetId: 'births-prefecture',
+    datasetName: '都道府県別出生数',
+    category: '人口',
+    indicatorLabel: '出生数',
+    searchWord: '出生',
+    namePattern: /^出生数$/,
+    note: '人口動態調査による出生数です。',
+  },
+  {
+    file: 'vacant-houses.json',
+    datasetId: 'vacant-houses-prefecture',
+    datasetName: '都道府県別空き家数',
+    category: '住宅',
+    indicatorLabel: '空き家数',
+    searchWord: '空き家',
+    namePattern: /^空き家数$/,
+    note: '空き家数です。値がない年は「データなし」と表示し、0とは扱いません。',
+  },
+  {
+    file: 'doctors.json',
+    datasetId: 'doctors-prefecture',
+    datasetName: '都道府県別医師数',
+    category: '医療福祉',
+    indicatorLabel: '医師数',
+    searchWord: '医師',
+    namePattern: /^医師数$/,
+    note: '医師・歯科医師・薬剤師統計による医師数です。値がない年は「データなし」と表示し、0とは扱いません。',
+  },
 ];
 
 const PREFECTURE_NAMES = [
