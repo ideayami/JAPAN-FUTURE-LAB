@@ -98,8 +98,9 @@ const DATASETS = [
     category: '交通',
     indicatorLabel: '交通事故発生件数',
     searchWord: '交通事故発生件数',
+    minYear: 2005,
     namePattern: /^交通事故発生件数$/,
-    note: '警察庁統計による交通事故発生件数です。値がない年は「データなし」と表示し、0とは扱いません。',
+    note: '警察庁統計による交通事故発生件数です（2005年以降を収録）。値がない年は「データなし」と表示し、0とは扱いません。',
   },
 ];
 
@@ -252,6 +253,7 @@ async function fetchObservations(indicator, config, currentYear) {
 
     const year = Number(match[1]);
     if (year > currentYear) continue;
+    if (config.minYear && year < config.minYear) continue;
 
     const value = parseValue(v.$);
     const key = `${code}:${year}`;
