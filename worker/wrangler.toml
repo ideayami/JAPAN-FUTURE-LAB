@@ -3,7 +3,7 @@ main = "src/index.ts"
 compatibility_date = "2026-12-01"
 
 [vars]
-ALLOWED_ORIGIN = "https://ideayami.github.io"
+ALLOWED_ORIGIN = "https://japan-future-lab.pages.dev"
 
 [[d1_databases]]
 binding = "DB"
