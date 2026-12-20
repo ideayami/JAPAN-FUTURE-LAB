@@ -81,6 +81,26 @@ const DATASETS = [
     namePattern: /^医師数$/,
     note: '医師・歯科医師・薬剤師統計による医師数です。値がない年は「データなし」と表示し、0とは扱いません。',
   },
+  {
+    file: 'housing.json',
+    datasetId: 'housing-prefecture',
+    datasetName: '都道府県別住宅数',
+    category: '住宅',
+    indicatorLabel: '住宅数',
+    searchWord: '住宅数',
+    namePattern: /^住宅数$/,
+    note: '住宅・土地統計調査による住宅数です。値がない年は「データなし」と表示し、0とは扱いません。',
+  },
+  {
+    file: 'transportation.json',
+    datasetId: 'traffic-accidents-prefecture',
+    datasetName: '都道府県別交通事故発生件数',
+    category: '交通',
+    indicatorLabel: '交通事故発生件数',
+    searchWord: '交通事故発生件数',
+    namePattern: /^交通事故発生件数$/,
+    note: '警察庁統計による交通事故発生件数です。値がない年は「データなし」と表示し、0とは扱いません。',
+  },
 ];
 
 const PREFECTURE_NAMES = [
