@@ -1,1 +1,4243 @@
-{"category":"housing","datasetId":"housing_sample_001","datasetName":"住宅（形式確認用サンプル）","description":"データ形式の確認用サンプルです。数値は実在の統計値ではありません。Phase 2で公的統計に置き換えます。","license":"サンプルのため利用条件なし","observations":[],"publisher":"未取得（サンプル）","retrievedAt":"","sourceUrl":"","updatedAt":"2026-12-16"}
+{
+  "datasetId": "housing-prefecture",
+  "datasetName": "都道府県別住宅数",
+  "category": "住宅",
+  "publisher": "総務省統計局（統計ダッシュボード）",
+  "sourceUrl": "https://dashboard.e-stat.go.jp/",
+  "license": "公共データ利用規約（第1.0版）（PDL1.0）",
+  "retrievedAt": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "description": "統計ダッシュボード（https://dashboard.e-stat.go.jp/）を加工してJAPAN FUTURE LABが作成。系列コード: 0801010100000010000（住宅数）。出典統計: 住宅・土地統計調査。住宅・土地統計調査による住宅数です。値がない年は「データなし」と表示し、0とは扱いません。更新日は本ファイルの作成日です。このサービスは、統計ダッシュボードのAPI機能を使用していますが、サービスの内容は総務省統計局によって保証されたものではありません。",
+  "observations": [
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 1744500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 411400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 384300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 578700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 338100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 318000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 539100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 664000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 488000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 513900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 1554500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 1375500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 4239200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 2133500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 636100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 289800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 310700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 210600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 229600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 596900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 535300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 970300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 1842500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 477300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 293500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 788600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 2848800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 1615300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 331900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 349400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 165300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 223500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 556500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 864600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 497700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 243700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 300800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 477400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 278800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 1400800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 221600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 459300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 507000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 375500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 355800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 609400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1978,
+      "indicator": "住宅数",
+      "value": 303000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 1923800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 444900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 413500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 632700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 353600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 333900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 578000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 763800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 531200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 564400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 1754400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 1587800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 4528200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 2374200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 690900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 302100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 341400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 221800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 252700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 647400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 577600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 1050600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 1994100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 518300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 321800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 885800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 3053700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 1738100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 374300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 364300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 180200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 233300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 594600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 935400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 532400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 263700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 320400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 512500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 299000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 1545300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 237900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 495600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 547700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 399400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 387800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 664000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1983,
+      "indicator": "住宅数",
+      "value": 338200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 2092500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 479400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 434900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 700800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 369400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 345600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 624700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 842200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 583700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 619300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 2022100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 1776500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 4817600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 2702800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 726700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 317300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 368400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 237700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 277500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 697500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 617700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 1145300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 2181700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 558500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 353300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 959800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 3301600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 1862700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 418100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 383400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 189800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 245800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 647300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 1015200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 565800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 279600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 341700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 557000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 323500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 1683500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 255800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 533000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 601200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 430000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 412200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 718500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1988,
+      "indicator": "住宅数",
+      "value": 388700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 2258800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 499300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 463400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 791000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 383400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 360700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 668100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 949300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 657400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 688900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 2333000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 2048600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 5299500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 3073600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 777300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 349300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 400900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 250900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 313700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 749900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 671900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 1248000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 2414300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 610300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 391900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 1023000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 3497600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 2019300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 473100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 400700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 201200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 254300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 692500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 1105600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 593100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 304100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 364500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 592000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 337500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 1838600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 269900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 544600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 641300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 457900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 438600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 747500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1993,
+      "indicator": "住宅数",
+      "value": 428300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 2433300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 534300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 502800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 886100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 413300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 394200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 728200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 1064800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 725400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 756000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 2595800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 2321100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 5669500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 3409100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 843500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 379100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 441000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 274800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 353800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 850400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 741100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 1388100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 2681000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 687000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 458700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 1110900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 3852500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 2214300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 525800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 431200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 214800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 277400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 759000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 1198300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 633100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 319500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 405300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 621300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 347200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 2008700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 299900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 586000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 687400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 495600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 473700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 781600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1998,
+      "indicator": "住宅数",
+      "value": 470500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 2572200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 559200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 527900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 942300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 428600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 415000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 781800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 1135900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 769700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 798700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 2826600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 2526200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 6186000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 3752000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 888000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 407700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 470500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 293000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 380300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 890800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 782900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 1487300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 2898800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 738700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 504100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 1201100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 4130800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 2380400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 562200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 459000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 231300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 283500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 803700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 1271800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 654600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 336300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 421100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 650100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 373500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 2194500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 303400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 603400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 729700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 516500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 490400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 809700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2003,
+      "indicator": "住宅数",
+      "value": 519700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 2730500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 580800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 549500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 1013900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 437400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 432700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 808200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 1223800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 839900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 855800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 3029000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 2717700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 6780500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 4067800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 929700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 424300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 498000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 308700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 398300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 946300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 835700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 1597900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 3132900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 791000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 567600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 1270200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 4346000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 2520700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 592600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 467900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 247200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 295800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 866600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 1356200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 691600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 355600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 446400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 681100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 377700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 2374800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 322900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 631100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 769500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 546500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 509600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 851300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2008,
+      "indicator": "住宅数",
+      "value": 566500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 2746600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 586300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 552100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 1034100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 446900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 431900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 782300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 1268200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 879000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 902900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 3266300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 2896200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 7359400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 4350800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 972300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 439000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 520400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 309600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 422100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 982200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 878400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 1659300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 3439000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 831200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 602500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 1320300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 4586000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 2733700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 615000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 475900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 250100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 304200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 885300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 1393500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 706400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 364900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 470500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 705200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 392400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 2492700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 338200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 660100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 804300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 569500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 533900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 864700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2013,
+      "indicator": "住宅数",
+      "value": 602800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 2807200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 592400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 579300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 1089300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 445700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 449000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 861300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 1328900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 926700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 949000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 3384700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 3029800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 7671600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 4503500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 994500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 452600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 535800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 325400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 422000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 1007900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 893900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 1714700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 3481800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 853700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 626000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 1338300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 4680200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 2680900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 617600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 485200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 256600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 314200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 916300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 1430700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 719900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 380700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 487700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 714300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 391600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 2581200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 352100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 659500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 813700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 581800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 546400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 879400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2018,
+      "indicator": "住宅数",
+      "value": 652600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 2888500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 590300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 579400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 1129200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 440600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 455400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 862900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 1390900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 971000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 967400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 3555100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 3191100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 8201400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 4765000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 1015200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 473900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 554000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 341400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 427000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 1039600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 924100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 1774100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 3664700,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 873500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 664200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 1372200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 4928600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 2798000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 639500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 495600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 262300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 320300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 955400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 1465500,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 726400,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 389200,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 492800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 736800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 388100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 2703300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 367900,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 655000,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 851100,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 603300,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 556800,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 899600,
+      "unit": "戸",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2023,
+      "indicator": "住宅数",
+      "value": 699400,
+      "unit": "戸",
+      "status": "actual"
+    }
+  ]
+}
