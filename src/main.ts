@@ -77,6 +77,8 @@ const DATASET_FILES = [
   './data/statistics/deaths.json',
   './data/statistics/vacant-houses.json',
   './data/statistics/doctors.json',
+  './data/statistics/housing.json',
+  './data/statistics/transportation.json',
 ];
 
 async function loadStatistics(): Promise<void> {
