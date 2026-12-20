@@ -11,6 +11,14 @@ const DATA_FILES = [
   'public/data/statistics/doctors.json',
   'public/data/statistics/housing.json',
   'public/data/statistics/transportation.json',
+  'public/data/statistics/marriages.json',
+  'public/data/statistics/divorces.json',
+  'public/data/statistics/hospitals.json',
+  'public/data/statistics/hospital-beds.json',
+  'public/data/statistics/job-openings-ratio.json',
+  'public/data/statistics/waiting-children.json',
+  'public/data/statistics/establishments.json',
+  'public/data/statistics/employees.json',
 ];
 
 test('統計データJSONが仕様の形式を満たす', async () => {

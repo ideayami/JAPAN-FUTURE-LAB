@@ -1,0 +1,4666 @@
+{
+  "datasetId": "job-openings-ratio-prefecture",
+  "datasetName": "都道府県別有効求人倍率",
+  "category": "雇用",
+  "publisher": "総務省統計局（統計ダッシュボード）",
+  "sourceUrl": "https://dashboard.e-stat.go.jp/",
+  "license": "公共データ利用規約（第1.0版）（PDL1.0）",
+  "retrievedAt": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "description": "統計ダッシュボード（https://dashboard.e-stat.go.jp/）を加工してJAPAN FUTURE LABが作成。系列コード: 0301020001000010010（有効求人倍率）。出典統計: 一般職業紹介状況（職業安定業務統計）。一般職業紹介状況（職業安定業務統計）による有効求人倍率です。値がない年は「データなし」と表示し、0とは扱いません。更新日は本ファイルの作成日です。このサービスは、統計ダッシュボードのAPI機能を使用していますが、サービスの内容は総務省統計局によって保証されたものではありません。",
+  "observations": [
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 0.96,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 0.91,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.19,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.33,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.05,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.21,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.46,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.13,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.06,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.24,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 0.85,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.75,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 0.93,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.2,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.48,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.48,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.59,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 0.98,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.25,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.52,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.17,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.54,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.3,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.05,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.16,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.2,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 0.98,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 0.99,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.05,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.14,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.24,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.47,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.47,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.2,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.17,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.4,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.22,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 0.93,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.11,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 0.93,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 0.97,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.11,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.05,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 1.03,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 0.87,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2015,
+      "indicator": "有効求人倍率",
+      "value": 0.84,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.04,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.08,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.28,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.46,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.16,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.3,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.42,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.24,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.18,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.43,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.04,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.14,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 2.01,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.05,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.31,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.6,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.6,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.82,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.17,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.41,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.71,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.34,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.63,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.42,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.17,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.31,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.38,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.13,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.14,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.16,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.36,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.46,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.65,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.65,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.39,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.33,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.62,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.4,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.11,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.32,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.11,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.13,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.32,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.19,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.22,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 1.02,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2016,
+      "indicator": "有効求人倍率",
+      "value": 0.97,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.11,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.24,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.4,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.59,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.35,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.54,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.45,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.45,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.34,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.61,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.23,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.24,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 2.08,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.15,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.5,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.8,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.85,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 2.01,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.36,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.6,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.79,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.53,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.82,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.6,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.29,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.5,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.57,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.28,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.29,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.27,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.61,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.61,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.78,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.81,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.49,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.4,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.73,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.51,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.18,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.5,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.23,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.18,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.6,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.42,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.4,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.19,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2017,
+      "indicator": "有効求人倍率",
+      "value": 1.11,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.18,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.3,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.46,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.69,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.52,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.64,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.51,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.6,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.43,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.71,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.33,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.35,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 2.13,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.2,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.7,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.96,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.99,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 2.07,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.47,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.69,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 2,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.67,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.95,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.71,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.38,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.57,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.76,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.43,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.46,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.34,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.64,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.72,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.95,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 2.05,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.58,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.45,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.79,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.61,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.27,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.6,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.31,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.25,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.69,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.54,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.5,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.31,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2018,
+      "indicator": "有効求人倍率",
+      "value": 1.17,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.24,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.24,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.39,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.63,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.48,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.54,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.51,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.62,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.4,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.7,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.31,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.31,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 2.1,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.19,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.64,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.91,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.95,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 2.05,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.42,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.6,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 2.01,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.57,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.93,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.66,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.35,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.6,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.78,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.43,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.49,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.41,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.71,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.7,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 2.02,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 2.05,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.62,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.5,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.8,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.64,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.29,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.57,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.29,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.22,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.63,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.53,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.45,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.35,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2019,
+      "indicator": "有効求人倍率",
+      "value": 1.19,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.03,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 0.99,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.09,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.26,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.29,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.15,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.25,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.33,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.06,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.26,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 0.98,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.45,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 0.87,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.28,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.31,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.31,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.64,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.05,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.16,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.39,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.04,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.21,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.16,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 0.95,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.17,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.29,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.04,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.21,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.05,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.32,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.46,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.59,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.42,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.27,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.16,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.42,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.33,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.03,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.15,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.09,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 0.98,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.23,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.19,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.18,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 1.14,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2020,
+      "indicator": "有効求人倍率",
+      "value": 0.81,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.05,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.19,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.3,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.44,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.27,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.28,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.35,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.06,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.26,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 0.93,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 0.85,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.19,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 0.79,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.34,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.37,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.34,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.74,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.19,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.33,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.43,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.1,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.17,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.2,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 0.94,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.06,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.13,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 0.93,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.17,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.09,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.35,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.49,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.39,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.32,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.33,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.19,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.36,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.28,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.08,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.06,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.2,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.06,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.3,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.16,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.32,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 1.25,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2021,
+      "indicator": "有効求人倍率",
+      "value": 0.73,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.13,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.17,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.34,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.37,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.51,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.56,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.42,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.47,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.17,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.47,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.03,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 0.96,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.49,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 0.87,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.57,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.56,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.59,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.89,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.4,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.54,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.64,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.28,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.37,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.39,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.09,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.19,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.23,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.01,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.23,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.15,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.51,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.7,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.52,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.54,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.52,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.27,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.51,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.42,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.19,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.17,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.34,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.18,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.41,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.35,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.43,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 1.35,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2022,
+      "indicator": "有効求人倍率",
+      "value": 0.89,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.06,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.18,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.24,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.37,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.35,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.43,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.39,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.41,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.17,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.42,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.06,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.01,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.78,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 0.91,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.55,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.46,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.61,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.8,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.29,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.46,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.59,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.23,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.35,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.31,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.1,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.22,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.3,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.02,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.16,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.13,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.41,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.56,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.55,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.55,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.51,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.2,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.45,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.38,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.18,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.24,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.37,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.22,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.34,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.42,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.41,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.23,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2023,
+      "indicator": "有効求人倍率",
+      "value": 1.04,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 0.99,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.11,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.19,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.25,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.27,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.33,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.27,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.33,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.14,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.35,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.02,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 0.98,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.77,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 0.91,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.46,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.39,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.51,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.75,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.28,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.33,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.54,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.13,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.28,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.17,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.21,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.21,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.01,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.14,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.13,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.28,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.44,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.44,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.45,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.46,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.16,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.44,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.35,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.09,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.18,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.3,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.19,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.23,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.35,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.3,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1.15,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2024,
+      "indicator": "有効求人倍率",
+      "value": 1,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 0.97,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.09,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.14,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.18,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.22,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.3,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.26,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.19,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.17,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.28,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.02,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 0.99,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.73,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 0.86,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.42,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.46,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.59,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.69,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.3,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.27,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.45,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.07,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.27,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.16,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.04,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.26,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.2,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 0.97,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.15,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.09,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.29,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.37,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.4,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.41,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.38,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.17,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.46,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.4,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.1,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.14,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.23,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.11,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.17,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.27,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.23,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 1.07,
+      "unit": "倍",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2025,
+      "indicator": "有効求人倍率",
+      "value": 0.97,
+      "unit": "倍",
+      "status": "actual"
+    }
+  ]
+}
