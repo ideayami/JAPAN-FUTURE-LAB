@@ -61,6 +61,62 @@ function hasValue(o: Observation): o is Observation & { value: number } {
   return typeof o.value === 'number' && Number.isFinite(o.value);
 }
 
+function formatChange(current: Observation, previous: Observation | undefined): string {
+  if (!hasValue(current) || !previous || !hasValue(previous)) return '—';
+  const diff = current.value - previous.value;
+  const sign = diff > 0 ? '+' : '';
+  const formatted = `${sign}${diff.toLocaleString('ja-JP', { maximumFractionDigits: 2 })} ${current.unit}`;
+  const percent =
+    current.unit !== '%' && previous.value > 0
+      ? `（${sign}${((diff / previous.value) * 100).toFixed(1)}%）`
+      : '';
+  return `${formatted}${percent}（${previous.year}年比）`;
+}
+
+function renderSummary(rows: Observation[]): HTMLElement | null {
+  const values = rows.filter(hasValue).sort((a, b) => b.value - a.value);
+  if (values.length === 0) return null;
+  const max = values[0]!;
+  const min = values[values.length - 1]!;
+  const median = values[Math.floor(values.length / 2)]!;
+  const fmt = (o: Observation & { value: number }) =>
+    `${o.areaName} ${o.value.toLocaleString('ja-JP')} ${o.unit}`;
+  return el(
+    'p',
+    'statistics-summary',
+    `値がある都道府県: ${values.length}件 ／ 最大: ${fmt(max)} ／ 中央値: ${fmt(median)} ／ 最小: ${fmt(min)}`,
+  );
+}
+
+function downloadCsv(
+  dataset: Dataset,
+  indicator: string,
+  year: number | null,
+  rows: Observation[],
+  previousByArea: Map<string, Observation>,
+): void {
+  const esc = (v: string | number | null) => `"${String(v ?? '').replaceAll('"', '""')}"`;
+  const lines = [
+    ['データセット', '指標', '年', '都道府県コード', '都道府県', '値', '単位', '区分', '前回年', '前回値', '増減', '出典', '出典URL', 'ライセンス'].map(esc).join(','),
+    ...rows.map((o) => {
+      const prev = previousByArea.get(o.areaCode);
+      const diff = hasValue(o) && prev && hasValue(prev) ? o.value - prev.value : null;
+      return [
+        dataset.datasetName, indicator, o.year, o.areaCode, o.areaName, o.value, o.unit,
+        STATUS_LABELS[o.status], prev?.year ?? null, prev?.value ?? null, diff,
+        dataset.publisher, dataset.sourceUrl, dataset.license,
+      ].map(esc).join(',');
+    }),
+  ];
+  const blob = new Blob([`\uFEFF${lines.join('\r\n')}`], { type: 'text/csv;charset=utf-8' });
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = `${dataset.datasetId}-${year ?? 'all'}.csv`;
+  link.click();
+  URL.revokeObjectURL(url);
+}
+
 function renderMeta(dataset: Dataset, shown: Observation[]): HTMLElement {
   const box = el('div', 'statistics-meta');
   const list = el('dl', 'statistics-meta-list');
@@ -98,7 +154,7 @@ function renderMeta(dataset: Dataset, shown: Observation[]): HTMLElement {
   return box;
 }
 
-function renderTable(rows: Observation[], caption: string): HTMLElement {
+function renderTable(rows: Observation[], caption: string, previousByArea: Map<string, Observation>): HTMLElement {
   const sorted = [...rows].sort((a, b) => {
     if (hasValue(a) && hasValue(b)) return b.value - a.value || a.areaCode.localeCompare(b.areaCode);
     if (hasValue(a)) return -1;
@@ -111,7 +167,7 @@ function renderTable(rows: Observation[], caption: string): HTMLElement {
   table.append(el('caption', 'statistics-caption', caption));
 
   const headRow = el('tr');
-  for (const title of ['順位', '都道府県', '値', 'グラフ', '区分']) {
+  for (const title of ['順位', '都道府県', '値', '前回比', 'グラフ', '区分']) {
     const th = el('th', '', title);
     th.scope = 'col';
     headRow.append(th);
@@ -154,6 +210,7 @@ function renderTable(rows: Observation[], caption: string): HTMLElement {
       el('td', 'statistics-rank', rankText),
       name,
       el('td', hasValue(o) ? 'statistics-value' : 'statistics-missing', valueText),
+      el('td', 'statistics-change', formatChange(o, previousByArea.get(o.areaCode))),
       barCell,
       statusCell,
     );
@@ -197,6 +254,14 @@ export function renderStatistics(container: HTMLElement, datasets: Dataset[]): v
       year = years.find((y) => byIndicator.some((o) => o.year === y && hasValue(o))) ?? years[0] ?? null;
     }
     const rows = byIndicator.filter((o) => o.year === year);
+    const previousByArea = new Map<string, Observation>();
+    if (year !== null) {
+      for (const o of byIndicator) {
+        if (o.year >= year || !hasValue(o)) continue;
+        const existing = previousByArea.get(o.areaCode);
+        if (!existing || o.year > existing.year) previousByArea.set(o.areaCode, o);
+      }
+    }
 
     const focused = controls.contains(document.activeElement)
       ? [...controls.querySelectorAll('select')].indexOf(document.activeElement as HTMLSelectElement)
@@ -254,9 +319,19 @@ export function renderStatistics(container: HTMLElement, datasets: Dataset[]): v
     }
 
     body.append(renderMeta(dataset, rows));
+    const summary = renderSummary(rows);
+    if (summary) body.append(summary);
+    if (rows.length > 0) {
+      const csvButton = el('button', 'statistics-csv-button', '表示中の表をCSVでダウンロード（出典付き）');
+      csvButton.type = 'button';
+      csvButton.addEventListener('click', () =>
+        downloadCsv(dataset, indicator, year, rows, previousByArea),
+      );
+      body.append(csvButton);
+    }
     body.append(
       rows.length > 0
-        ? renderTable(rows, `${year}年の${indicator}（値の降順）`)
+        ? renderTable(rows, `${year}年の${indicator}（値の降順）`, previousByArea)
         : el('p', 'statistics-empty', 'データなし'),
     );
   };

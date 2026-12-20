@@ -28,11 +28,11 @@ app.innerHTML = `
       <div class="hero-links">
         <a class="card-link" href="#map">
           <strong>日本地図</strong>
-          <span>都道府県別の人口・高齢化率・出生数・空き家数・医師数を見る</span>
+          <span>都道府県別の人口・高齢化率・出生数・死亡数・空き家数・医師数を見る</span>
         </a>
         <a class="card-link" href="#statistics">
           <strong>統計データ</strong>
-          <span>人口・高齢化率・出生数・空き家数・医師数の実データを見る</span>
+          <span>人口・高齢化率・出生数・死亡数・空き家数・医師数の実データを見る</span>
         </a>
         <a class="card-link" href="#simulation">
           <strong>シミュレーション</strong>
@@ -74,6 +74,7 @@ const DATASET_FILES = [
   './data/statistics/population.json',
   './data/statistics/aging.json',
   './data/statistics/births.json',
+  './data/statistics/deaths.json',
   './data/statistics/vacant-houses.json',
   './data/statistics/doctors.json',
 ];

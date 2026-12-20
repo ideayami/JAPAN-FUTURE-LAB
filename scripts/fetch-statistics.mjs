@@ -52,6 +52,16 @@ const DATASETS = [
     note: '人口動態調査による出生数です。',
   },
   {
+    file: 'deaths.json',
+    datasetId: 'deaths-prefecture',
+    datasetName: '都道府県別死亡数',
+    category: '人口',
+    indicatorLabel: '死亡数',
+    searchWord: '死亡数',
+    namePattern: /^死亡数$/,
+    note: '人口動態調査による死亡数です（日本人のみ）。',
+  },
+  {
     file: 'vacant-houses.json',
     datasetId: 'vacant-houses-prefecture',
     datasetName: '都道府県別空き家数',

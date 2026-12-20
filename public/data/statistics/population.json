@@ -5,8 +5,8 @@
   "publisher": "総務省統計局（統計ダッシュボード）",
   "sourceUrl": "https://dashboard.e-stat.go.jp/",
   "license": "公共データ利用規約（第1.0版）（PDL1.0）",
-  "retrievedAt": "2026-12-19",
-  "updatedAt": "2026-12-19",
+  "retrievedAt": "2026-12-20",
+  "updatedAt": "2026-12-20",
   "description": "統計ダッシュボード（https://dashboard.e-stat.go.jp/）を加工してJAPAN FUTURE LABが作成。系列コード: 0201010000000010000（総人口（総数））。出典統計: 国勢調査／人口推計。国勢調査以外の年の値には、公的な人口推計による値が含まれます。更新日は本ファイルの作成日です。このサービスは、統計ダッシュボードのAPI機能を使用していますが、サービスの内容は総務省統計局によって保証されたものではありません。",
   "observations": [
     {

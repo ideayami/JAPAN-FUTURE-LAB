@@ -331,3 +331,6 @@ th {
 .method-link { color: inherit; }
 .method-formula { padding: 8px 12px; background: rgb(128 128 128 / 12%); border-radius: 6px; }
 .method-credit { font-size: 0.85rem; }
+.statistics-summary { font-weight: 600; margin: 8px 0; }
+.statistics-csv-button { font: inherit; padding: 6px 12px; margin: 4px 0 8px; cursor: pointer; }
+.statistics-table .statistics-change { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
