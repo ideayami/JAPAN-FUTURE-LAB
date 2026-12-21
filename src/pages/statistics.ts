@@ -237,6 +237,7 @@ export function renderStatistics(container: HTMLElement, datasets: Dataset[]): v
   }
 
   let datasetIndex = 0;
+  let category = 'すべて';
   let indicator = '';
   let year: number | null = null;
 
@@ -268,10 +269,30 @@ export function renderStatistics(container: HTMLElement, datasets: Dataset[]): v
       : -1;
     controls.replaceChildren();
 
+    const categories = ['すべて', ...new Set(datasets.map((d) => d.category))];
+    if (categories.length > 2) {
+      controls.append(createSelect(
+        'カテゴリ',
+        categories.map((c) => ({ value: c, label: c })),
+        category,
+        (value) => {
+          category = value;
+          const first = datasets.findIndex(
+            (d) => category === 'すべて' || d.category === category,
+          );
+          if (first >= 0) datasetIndex = first;
+          indicator = '';
+          year = null;
+          update();
+        },
+      ));
+    }
     if (datasets.length > 1) {
       controls.append(createSelect(
         'データセット',
-        datasets.map((d, i) => ({ value: String(i), label: d.datasetName })),
+        datasets
+          .map((d, i) => ({ value: String(i), label: d.datasetName, category: d.category }))
+          .filter((o) => category === 'すべて' || o.category === category),
         String(datasetIndex),
         (value) => {
           datasetIndex = Number(value);

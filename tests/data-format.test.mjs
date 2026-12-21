@@ -18,6 +18,10 @@ const DATA_FILES = [
   'public/data/statistics/job-openings-ratio.json',
   'public/data/statistics/waiting-children.json',
   'public/data/statistics/establishments.json',
+  'public/data/statistics/households.json',
+  'public/data/statistics/elementary-schools.json',
+  'public/data/statistics/penal-code-offenses.json',
+  'public/data/statistics/public-assistance-elderly.json',
   'public/data/statistics/employees.json',
 ];
 

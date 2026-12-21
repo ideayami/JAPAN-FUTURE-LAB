@@ -1,0 +1,4666 @@
+{
+  "datasetId": "households-prefecture",
+  "datasetName": "都道府県別世帯数（総数）",
+  "category": "人口",
+  "publisher": "総務省統計局（統計ダッシュボード）",
+  "sourceUrl": "https://dashboard.e-stat.go.jp/",
+  "license": "公共データ利用規約（第1.0版）（PDL1.0）",
+  "retrievedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "description": "統計ダッシュボード（https://dashboard.e-stat.go.jp/）を加工してJAPAN FUTURE LABが作成。系列コード: 0202000000000010000（世帯数（総数））。出典統計: 国勢調査。国勢調査による世帯数（総数）です。調査年以外の年は「データなし」と表示し、0とは扱いません。更新日は本ファイルの作成日です。このサービスは、統計ダッシュボードのAPI機能を使用していますが、サービスの内容は総務省統計局によって保証されたものではありません。",
+  "observations": [
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 1623589,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 387587,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 363677,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 526916,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 320976,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 303706,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 502786,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 590131,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 433371,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 459914,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 1323713,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 1152380,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 3989787,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 1906467,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 608897,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 269323,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 290183,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 198933,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 210524,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 542425,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 483766,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 868333,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 1619043,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 434409,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 250944,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 739481,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 2526821,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 1440612,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 285785,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 308341,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 156826,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 212418,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 511202,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 792716,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 461875,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 223393,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 270121,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 434384,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 257440,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 1261777,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 213152,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 435477,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 473421,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 344100,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 318478,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 550297,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1975,
+      "indicator": "世帯数（総数）",
+      "value": 260866,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 1843386,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 428557,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 397847,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 599968,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 343418,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 323583,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 550442,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 692855,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 490152,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 516390,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 1584655,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 1418917,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 4320207,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 2258649,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 658213,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 291388,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 322071,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 212744,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 227928,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 591022,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 539740,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 969904,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 1878100,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 477992,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 294534,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 828369,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 2774652,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 1592224,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 340335,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 327434,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 168520,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 226552,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 561355,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 877120,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 498627,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 240321,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 293979,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 470653,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 275713,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 1432382,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 233117,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 470927,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 525564,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 379040,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 359013,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 607452,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1980,
+      "indicator": "世帯数（総数）",
+      "value": 299015,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 1930078,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 443995,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 412880,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 641669,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 350976,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 331303,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 574968,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 758085,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 521556,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 556268,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 1751372,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 1572575,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 4511423,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 2491849,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 680756,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 300526,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 338066,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 224295,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 244804,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 621880,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 567946,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 1033037,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 1985108,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 508085,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 320354,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 860309,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 2904717,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 1666482,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 375311,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 333839,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 173211,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 233161,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 583470,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 922244,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 518938,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 248498,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 306996,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 492583,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 283424,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 1522528,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 242619,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 489492,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 553963,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 395855,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 376071,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 640954,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1985,
+      "indicator": "世帯数（総数）",
+      "value": 334778,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 2031612,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 455304,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 427458,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 699740,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 358562,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 341638,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 606936,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 833634,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 573521,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 603198,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 2044234,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 1813903,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 4785406,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 2847812,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 707779,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 314602,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 361157,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 234192,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 263553,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 657286,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 602906,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 1117693,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 2174110,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 546117,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 352364,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 902420,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 3091912,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 1791672,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 413323,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 345446,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 179829,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 236110,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 609712,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 981096,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 536936,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 259729,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 322797,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 512771,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 291804,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 1639213,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 251225,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 503741,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 578862,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 411634,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 392653,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 659880,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1990,
+      "indicator": "世帯数（総数）",
+      "value": 368295,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 2187000,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 482731,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 453722,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 776944,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 374821,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 360178,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 653814,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 922745,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 625174,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 650836,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 2289138,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 2015296,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 4998492,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 3093998,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 757341,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 337290,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 390212,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 246911,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 292336,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 713414,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 645341,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 1204189,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 2358519,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 596909,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 394848,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 966598,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 3300335,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 1871922,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 456849,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 366141,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 189405,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 246476,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 659078,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 1049588,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 564210,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 274953,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 346147,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 541701,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 304237,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 1782911,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 267862,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 529872,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 618211,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 435040,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 421222,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 688646,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1995,
+      "indicator": "世帯数（総数）",
+      "value": 404253,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 2306419,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 506540,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 476398,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 833366,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 389190,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 377049,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 687828,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 985829,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 667459,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 695092,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 2482374,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 2173312,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 5423551,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 3341233,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 795868,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 357574,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 411341,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 259612,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 308724,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 758164,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 680317,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 1280984,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 2548219,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 636682,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 440294,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 1026724,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 3485910,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 2040709,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 486896,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 380698,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 201067,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 257530,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 691620,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 1099536,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 583725,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 288808,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 364972,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 566146,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 321140,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 1917721,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 278306,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 544878,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 647216,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 453814,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 439012,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 716610,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2000,
+      "indicator": "世帯数（総数）",
+      "value": 446286,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 2380251,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 510779,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 483926,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 865200,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 393038,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 386728,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 709644,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 1032476,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 709346,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 726203,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 2650115,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 2325232,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 5890792,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 3591866,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 819552,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 371815,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 424585,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 269577,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 321261,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 780245,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 713452,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 1353578,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 2758637,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 675459,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 479217,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 1079041,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 3654293,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 2146488,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 503068,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 384880,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 209541,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 260864,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 732346,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 1145551,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 591460,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 298480,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 377691,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 582803,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 324439,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 2009911,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 287431,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 553620,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 667533,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 469270,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 451208,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 725045,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2005,
+      "indicator": "世帯数（総数）",
+      "value": 488368,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 2424317,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 513385,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 483934,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 901862,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 390136,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 388608,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 720794,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 1088411,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 745604,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 755756,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 2841595,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 2515904,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 6393768,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 3844525,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 839039,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 383439,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 441170,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 275599,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 327721,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 794461,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 737151,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 1399140,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 2933802,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 704607,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 517748,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 1122057,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 3832386,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 2255318,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 523523,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 393553,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 211964,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 262219,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 754511,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 1184967,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 597432,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 302294,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 390474,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 590888,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 321909,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 2110468,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 295038,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 558660,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 688234,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 482051,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 460505,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 729386,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2010,
+      "indicator": "世帯数（総数）",
+      "value": 520191,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 2444810,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 510945,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 493049,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 944720,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 388560,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 393396,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 737598,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 1124349,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 763097,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 773952,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 2971659,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 2609132,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 6701122,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 3979278,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 848150,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 391171,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 453368,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 279687,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 330976,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 807108,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 753212,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 1429600,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 3063833,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 720292,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 537550,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 1152902,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 3923887,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 2315200,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 530221,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 392332,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 216894,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 265008,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 772977,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 1211425,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 598834,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 305754,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 398551,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 591972,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 319011,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 2201037,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 302109,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 560720,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 704730,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 486535,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 462858,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 724690,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2015,
+      "indicator": "世帯数（総数）",
+      "value": 560424,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 2476846,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 511526,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 492436,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 982523,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 385187,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 398015,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 742911,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 1184133,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 796923,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 805252,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 3162743,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 2773840,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 7227180,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 4223706,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 864750,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 403989,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 469910,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 291662,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 338853,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 832097,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 780730,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 1483472,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 3238301,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 742598,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 571374,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 1190527,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 4135879,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 2402484,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 544981,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 394483,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 219742,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 269892,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 801409,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 1243527,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 598824,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 308210,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 406985,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 601402,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 315272,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 2323325,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 312680,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 558230,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 719154,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 489249,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 470055,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 728179,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2020,
+      "indicator": "世帯数（総数）",
+      "value": 614708,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 2472790,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 498905,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 487352,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 1008764,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 378666,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 399066,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 735508,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 1229252,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 819614,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 821856,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 3304111,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 2888950,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 7588310,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 4359947,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 866748,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 409662,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 478464,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 295766,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 347251,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 846050,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 795922,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 1508510,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 3369741,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 752220,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 593649,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 1224671,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 4320461,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 2466773,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 545814,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 389965,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 220800,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 267173,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 809770,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 1247713,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 588551,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 304726,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 411088,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 594867,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 307401,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 2412177,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 320410,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 554647,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 737218,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 495329,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 469304,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 723342,
+      "unit": "世帯",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2025,
+      "indicator": "世帯数（総数）",
+      "value": 655345,
+      "unit": "世帯",
+      "status": "actual"
+    }
+  ]
+}
