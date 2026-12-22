@@ -154,14 +154,49 @@ function renderMeta(dataset: Dataset, shown: Observation[]): HTMLElement {
   return box;
 }
 
-function renderTable(rows: Observation[], caption: string, previousByArea: Map<string, Observation>): HTMLElement {
-  const sorted = [...rows].sort((a, b) => {
+type SortOrder = 'desc' | 'asc' | 'area';
+
+const SORT_LABELS: Record<SortOrder, string> = {
+  desc: '値の降順',
+  asc: '値の昇順',
+  area: '都道府県順',
+};
+
+function renderTable(
+  rows: Observation[],
+  caption: string,
+  previousByArea: Map<string, Observation>,
+  sortOrder: SortOrder,
+): HTMLElement {
+  // 順位は表示順によらず値の降順で決める。同じ値は同じ順位。
+  const byValueDesc = [...rows].sort((a, b) => {
     if (hasValue(a) && hasValue(b)) return b.value - a.value || a.areaCode.localeCompare(b.areaCode);
     if (hasValue(a)) return -1;
     if (hasValue(b)) return 1;
     return a.areaCode.localeCompare(b.areaCode);
   });
-  const max = sorted.reduce((m, o) => (hasValue(o) ? Math.max(m, o.value) : m), 0);
+  const rankByArea = new Map<string, number>();
+  let currentRank = 0;
+  let previousValue: number | null = null;
+  byValueDesc.forEach((o, index) => {
+    if (!hasValue(o)) return;
+    if (o.value !== previousValue) currentRank = index + 1;
+    previousValue = o.value;
+    rankByArea.set(o.areaCode, currentRank);
+  });
+
+  const sorted =
+    sortOrder === 'desc'
+      ? byValueDesc
+      : sortOrder === 'asc'
+        ? [...rows].sort((a, b) => {
+            if (hasValue(a) && hasValue(b)) return a.value - b.value || a.areaCode.localeCompare(b.areaCode);
+            if (hasValue(a)) return -1;
+            if (hasValue(b)) return 1;
+            return a.areaCode.localeCompare(b.areaCode);
+          })
+        : [...rows].sort((a, b) => a.areaCode.localeCompare(b.areaCode));
+  const max = byValueDesc.reduce((m, o) => (hasValue(o) ? Math.max(m, o.value) : m), 0);
 
   const table = el('table', 'statistics-table');
   table.append(el('caption', 'statistics-caption', caption));
@@ -177,20 +212,15 @@ function renderTable(rows: Observation[], caption: string, previousByArea: Map<s
   thead.append(headRow);
 
   const tbody = el('tbody');
-  let rank = 0;
-  let previous: number | null = null;
 
-  sorted.forEach((o, index) => {
+  sorted.forEach((o) => {
     const row = el('tr');
     const barCell = el('td', 'statistics-bar-cell');
     let rankText = '—';
     let valueText = 'データなし';
 
     if (hasValue(o)) {
-      // 同じ値は同じ順位
-      if (o.value !== previous) rank = index + 1;
-      previous = o.value;
-      rankText = String(rank);
+      rankText = String(rankByArea.get(o.areaCode) ?? '—');
       valueText = `${o.value.toLocaleString('ja-JP')} ${o.unit}`;
 
       const track = el('div', 'statistics-bar-track');
@@ -240,6 +270,7 @@ export function renderStatistics(container: HTMLElement, datasets: Dataset[]): v
   let category = 'すべて';
   let indicator = '';
   let year: number | null = null;
+  let sortOrder: SortOrder = 'desc';
 
   const update = (): void => {
     const dataset = datasets[datasetIndex];
@@ -325,6 +356,18 @@ export function renderStatistics(container: HTMLElement, datasets: Dataset[]): v
         },
       ));
     }
+    controls.append(createSelect(
+      '並び順',
+      (Object.keys(SORT_LABELS) as SortOrder[]).map((value) => ({
+        value,
+        label: SORT_LABELS[value],
+      })),
+      sortOrder,
+      (value) => {
+        sortOrder = value as SortOrder;
+        update();
+      },
+    ));
     if (focused >= 0) controls.querySelectorAll('select')[focused]?.focus();
 
     body.replaceChildren(el('h3', 'statistics-subtitle', dataset.datasetName));
@@ -352,7 +395,12 @@ export function renderStatistics(container: HTMLElement, datasets: Dataset[]): v
     }
     body.append(
       rows.length > 0
-        ? renderTable(rows, `${year}年の${indicator}（値の降順）`, previousByArea)
+        ? renderTable(
+            rows,
+            `${year}年の${indicator}（${SORT_LABELS[sortOrder]}）`,
+            previousByArea,
+            sortOrder,
+          )
         : el('p', 'statistics-empty', 'データなし'),
     );
   };

@@ -1,0 +1,9319 @@
+{
+  "datasetId": "pharmacists-prefecture",
+  "datasetName": "都道府県別薬剤師数",
+  "category": "医療福祉",
+  "publisher": "総務省統計局（統計ダッシュボード）",
+  "sourceUrl": "https://dashboard.e-stat.go.jp/",
+  "license": "公共データ利用規約（第1.0版）（PDL1.0）",
+  "retrievedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "description": "統計ダッシュボード（https://dashboard.e-stat.go.jp/）を加工してJAPAN FUTURE LABが作成。系列コード: 1505060000000010000（薬剤師数）。出典統計: 医師・歯科医師・薬剤師統計。医師・歯科医師・薬剤師統計による薬剤師数です。値がない年は「データなし」と表示し、0とは扱いません。更新日は本ファイルの作成日です。このサービスは、統計ダッシュボードのAPI機能を使用していますが、サービスの内容は総務省統計局によって保証されたものではありません。",
+  "observations": [
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 5227,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 897,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 1142,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 2317,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 957,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 959,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 1805,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 2022,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 1378,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 1487,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 4011,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 4619,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 18790,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 7072,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 1890,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 1800,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 1545,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 778,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 684,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 2043,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 1885,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 3473,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 6995,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 1335,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 1030,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 3116,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 12547,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 6063,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 1231,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 1273,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 587,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 535,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 1700,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 2870,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 1498,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 1371,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 984,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 1462,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 1018,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 4482,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 855,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 1247,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 1534,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 1115,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 750,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 1053,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1982,
+      "indicator": "薬剤師数",
+      "value": 958,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 5639,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 1018,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 1206,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 2410,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 991,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 1006,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 1918,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 2186,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 1480,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 1562,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 4475,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 4930,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 18944,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 7340,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 1963,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 1881,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 1693,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 839,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 701,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 2151,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 1914,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 3595,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 7103,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 1353,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 1144,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 3133,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 12853,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 6343,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 1257,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 1308,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 619,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 563,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 1783,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 3044,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 1625,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 1423,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 1125,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 1582,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 1049,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 4585,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 944,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 1317,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 1564,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 1107,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 825,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 1138,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1984,
+      "indicator": "薬剤師数",
+      "value": 1071,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 5941,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 1068,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 1259,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 2528,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 1039,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 1044,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 2028,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 2334,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 1568,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 1670,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 4823,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 5069,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 19705,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 7912,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 2107,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 2015,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 1759,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 888,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 730,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 2249,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 1942,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 3775,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 7459,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 1427,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 1200,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 3203,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 13605,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 6659,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 1278,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 1343,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 636,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 595,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 1930,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 3060,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 1687,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 1455,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 1103,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 1732,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 1039,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 4775,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 983,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 1371,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 1665,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 1151,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 881,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 1198,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1986,
+      "indicator": "薬剤師数",
+      "value": 1102,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 6374,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 1115,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 1351,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 2776,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 1134,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 1088,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 2100,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 2508,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 1679,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 1827,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 5253,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 5677,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 20321,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 8330,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 2194,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 2085,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 1717,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 947,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 723,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 2393,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 2051,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 4015,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 7479,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 1557,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 1263,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 3400,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 14275,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 6935,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 1430,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 1400,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 696,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 616,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 2025,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 3119,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 1850,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 1618,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 1268,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 1684,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 1100,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 5131,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 1055,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 1445,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 1789,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 1193,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 962,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 1327,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1988,
+      "indicator": "薬剤師数",
+      "value": 1154,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 6718,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 1166,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 1418,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 2898,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 1144,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 1170,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 2131,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 2696,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 1850,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 1947,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 5876,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 5895,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 20792,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 9042,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 2311,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 2162,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 1760,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 1006,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 799,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 2425,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 2102,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 4321,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 7727,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 1641,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 1395,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 3452,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 14749,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 7306,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 1570,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 1413,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 729,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 614,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 2091,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 3684,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 1920,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 1698,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 1289,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 1752,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 1126,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 5530,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 1141,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 1537,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 1906,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 1182,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 993,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 1382,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1990,
+      "indicator": "薬剤師数",
+      "value": 1171,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 7105,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 1237,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 1415,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 2914,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 1229,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 1214,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 2217,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 3447,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 2023,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 1984,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 6683,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 6257,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 23302,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 9868,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 2473,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 2252,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 1793,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 1050,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 870,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 2591,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 2233,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 4620,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 8148,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 1738,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 1540,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 3643,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 15564,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 7877,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 1576,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 1590,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 772,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 650,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 2179,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 3967,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 2028,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 1861,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 1385,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 1891,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 1167,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 5963,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 1194,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 1681,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 1900,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 1192,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 1059,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 1474,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1992,
+      "indicator": "薬剤師数",
+      "value": 1205,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 7601,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 1347,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 1505,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 3144,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 1313,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 1245,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 2424,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 3737,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 2194,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 2139,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 7234,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 7187,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 25984,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 11003,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 2668,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 2330,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 1998,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 1089,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 947,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 2806,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 2394,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 4952,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 8693,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 1903,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 1592,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 3945,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 16853,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 8595,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 1774,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 1598,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 808,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 704,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 2341,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 4330,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 2239,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 2073,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 1478,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 1900,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 1256,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 6777,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 1275,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 1870,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 2137,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 1299,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 1130,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 1728,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1994,
+      "indicator": "薬剤師数",
+      "value": 1332,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 8066,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 1422,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 1598,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 3482,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 1427,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 1378,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 2506,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 4455,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 2333,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 2430,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 8086,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 7932,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 29006,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 12213,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 2835,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 2527,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 2167,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 1173,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 1034,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 3038,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 2714,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 5470,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 9242,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 2089,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 1699,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 4256,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 18362,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 9504,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 2028,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 1857,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 871,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 768,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 2785,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 4937,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 2403,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 2236,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 1593,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 2033,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 1302,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 7508,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 1343,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 2050,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 2277,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 1366,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 1193,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 1938,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1996,
+      "indicator": "薬剤師数",
+      "value": 1368,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 8507,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 1519,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 1680,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 3589,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 1494,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 1439,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 2804,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 4799,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 2459,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 2546,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 8682,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 8743,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 31042,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 13033,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 3001,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 2627,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 2293,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 1198,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 1134,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 3132,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 2942,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 5854,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 9740,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 2215,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 1800,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 4517,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 18905,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 10250,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 2251,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 1895,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 877,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 820,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 2903,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 5249,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 2543,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 2322,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 1668,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 2102,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 1322,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 7778,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 1436,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 2146,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 2352,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 1489,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 1247,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 2130,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1998,
+      "indicator": "薬剤師数",
+      "value": 1479,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 8982,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 1556,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 1741,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 3737,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 1614,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 1566,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 2983,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 5022,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 2778,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 2726,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 9483,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 9460,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 32761,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 14147,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 3218,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 2757,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 2080,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 1254,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 1208,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 3442,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 3042,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 6498,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 10339,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 2330,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 1874,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 4793,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 18709,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 10844,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 2339,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 1966,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 928,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 893,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 3211,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 5426,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 2733,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 2413,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 1817,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 2273,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 1336,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 8048,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 1511,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 2281,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 2558,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 1624,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 1359,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 2247,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2000,
+      "indicator": "薬剤師数",
+      "value": 1570,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 9406,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 1684,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 1919,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 3852,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 1684,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 1611,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 2983,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 5142,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 2939,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 2821,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 10086,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 9920,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 35766,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 14930,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 3418,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 2875,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 2274,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 1285,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 1301,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 3565,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 3252,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 6794,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 10718,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 2610,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 2152,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 4987,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 20013,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 11351,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 2514,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 2009,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 954,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 949,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 3318,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 5636,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 2816,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 2412,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 1875,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 2329,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 1428,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 8545,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 1465,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 2420,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 2682,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 1739,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 1466,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 2356,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2002,
+      "indicator": "薬剤師数",
+      "value": 1493,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 9704,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 1724,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 1974,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 4120,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 1682,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 1666,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 3057,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 5562,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 3147,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 2936,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 11050,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 10657,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 37704,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 15672,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 3568,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 2997,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 2375,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 1254,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 1362,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 3726,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 3437,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 6852,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 11465,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 2629,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 2345,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 5176,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 21326,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 11803,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 2634,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 2041,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 990,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 1005,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 3435,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 5610,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 2908,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 2492,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 1991,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 2382,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 1511,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 8854,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 1587,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 2537,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 2839,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 1809,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 1602,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 2474,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2004,
+      "indicator": "薬剤師数",
+      "value": 1698,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 10024,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 1796,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 2025,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 4482,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 1776,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 1706,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 3163,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 5937,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 3261,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 3078,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 11742,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 11190,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 39323,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 16507,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 3750,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 3031,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 2484,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 1251,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 1404,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 3813,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 3581,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 7415,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 12059,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 2773,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 2425,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 5524,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 22047,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 12458,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 2689,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 2094,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 1016,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 1075,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 3587,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 5991,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 2935,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 2446,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 2070,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 2484,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 1581,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 9291,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 1657,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 2617,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 2998,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 1894,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 1678,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 2583,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2006,
+      "indicator": "薬剤師数",
+      "value": 1822,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 10448,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 1882,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 2117,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 4871,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 1891,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 1814,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 3365,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 6158,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 3520,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 3199,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 12719,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 12227,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 42535,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 17650,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 3932,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 3048,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 2505,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 1286,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 1476,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 4019,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 3703,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 7697,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 12716,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 2964,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 2697,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 5823,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 23288,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 13237,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 2734,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 2101,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 1054,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 1143,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 3719,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 6119,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 3045,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 2574,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 2138,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 2568,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 1580,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 10097,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 1733,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 2699,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 3247,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 1998,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 1757,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 2755,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2008,
+      "indicator": "薬剤師数",
+      "value": 1903,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 10568,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 2012,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 2123,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 4874,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 1856,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 1905,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 3461,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 6286,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 3597,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 3321,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 13417,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 12254,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 44356,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 19610,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 4018,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 3057,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 2572,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 1324,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 1492,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 4072,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 3681,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 7832,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 13202,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 3094,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 2794,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 5873,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 23824,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 13372,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 2751,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 2135,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 1071,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 1163,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 3775,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 6463,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 3060,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 2609,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 2180,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 2596,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 1642,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 10551,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 1770,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 2709,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 3400,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 2074,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 1904,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 2836,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2010,
+      "indicator": "薬剤師数",
+      "value": 1981,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 10585,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 2052,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 2183,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 4836,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 1924,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 1932,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 3288,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 6375,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 3705,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 3454,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 13712,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 12305,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 44718,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 20212,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 4105,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 2937,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 2567,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 1369,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 1593,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 4125,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 3718,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 7814,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 13426,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 3080,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 2849,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 5726,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 23814,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 13654,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 2947,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 2192,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 1082,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 1219,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 3777,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 6556,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 3159,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 2570,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 2250,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 2687,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 1698,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 10880,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 1779,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 2731,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 3421,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 2136,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 1962,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 2919,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2012,
+      "indicator": "薬剤師数",
+      "value": 2029,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 10803,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 2111,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 2232,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 5028,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 1961,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 1991,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 3455,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 6385,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 3826,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 3583,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 14190,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 12776,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 46343,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 21541,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 4247,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 2843,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 2618,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 1453,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 1637,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 4256,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 3811,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 7970,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 14056,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 3229,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 2936,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 5894,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 23844,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 13914,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 2617,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 2163,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 1091,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 1275,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 3937,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 6767,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 3225,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 2598,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 2332,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 2752,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 1669,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 11193,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 1799,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 2834,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 3593,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 2187,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 2034,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 3043,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2014,
+      "indicator": "薬剤師数",
+      "value": 2109,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 11321,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 2210,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 2303,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 5354,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 2009,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 2035,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 3582,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 6605,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 3934,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 3798,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 15100,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 13556,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 48813,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 22104,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 4403,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 2813,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 2689,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 1426,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 1707,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 4393,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 3868,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 8144,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 14684,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 3402,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 3100,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 6263,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 25632,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 14616,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 2791,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 2288,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 1134,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 1316,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 4121,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 7021,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 3372,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 2610,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 2415,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 2832,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 1706,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 11794,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 1907,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 2901,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 3724,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 2221,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 2037,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 3098,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2016,
+      "indicator": "薬剤師数",
+      "value": 2171,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 11582,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 2306,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 2421,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 5455,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 2056,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 2109,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 3673,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 6604,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 4160,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 3963,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 15793,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 14282,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 50562,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 22913,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 4476,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 2794,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 2728,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 1466,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 1797,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 4493,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 3921,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 8320,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 15446,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 3511,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 3245,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 6518,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 26278,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 15068,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 2830,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 2326,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 1200,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 1377,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 4167,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 7229,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 3433,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 2674,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 2478,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 2970,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 1744,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 12307,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 1941,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 2925,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 3879,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 2236,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 2193,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 3181,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2018,
+      "indicator": "薬剤師数",
+      "value": 2259,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 11802,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 2345,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 2536,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 5502,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 2066,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 2129,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 3792,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 6704,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 4350,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 4130,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 16370,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 14823,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 52842,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 23872,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 4514,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 2855,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 2829,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 1489,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 1852,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 4603,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 4060,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 8485,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 16003,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 3550,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 3352,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 6828,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 27297,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 15663,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 3287,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 2400,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 1229,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 1429,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 4281,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 7332,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 3498,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 2619,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 2510,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 3024,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 1787,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 12714,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 1952,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 2954,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 4036,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 2317,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 2272,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 3266,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2020,
+      "indicator": "薬剤師数",
+      "value": 2432,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 11625,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 2373,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 2572,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 5570,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 2055,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 2174,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 3791,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 6709,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 4376,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 4157,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 16729,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 14746,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 53527,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 23718,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 4563,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 2932,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 2853,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 1500,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 1861,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 4667,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 4108,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 8403,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 16239,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 3607,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 3359,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 6806,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 27586,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 15594,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 3219,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 2346,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 1243,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 1451,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 4245,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 7324,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 3524,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 2595,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 2429,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 3186,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 1792,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 12796,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 2013,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 2950,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 3983,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 2364,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 2288,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 3307,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2022,
+      "indicator": "薬剤師数",
+      "value": 2435,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 11854,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 2405,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 2507,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 5709,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 2022,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 2211,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 3891,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 6475,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 4370,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 4173,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 17270,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 15218,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 55020,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 24212,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 4597,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 2905,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 2890,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 1492,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 1928,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 4746,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 4218,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 8516,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 16925,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 3624,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 3480,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 6800,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 28055,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 15839,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 3086,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 2371,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 1200,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 1433,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 4296,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 7323,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 3442,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 2617,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 2410,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 3188,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 1753,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 13094,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 1983,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 2981,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 4046,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 2370,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 2269,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 3351,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2024,
+      "indicator": "薬剤師数",
+      "value": 2480,
+      "unit": "人",
+      "status": "actual"
+    }
+  ]
+}

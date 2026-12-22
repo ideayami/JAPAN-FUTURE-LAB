@@ -23,6 +23,10 @@ const DATA_FILES = [
   'public/data/statistics/penal-code-offenses.json',
   'public/data/statistics/public-assistance-elderly.json',
   'public/data/statistics/employees.json',
+  'public/data/statistics/junior-high-schools.json',
+  'public/data/statistics/high-schools.json',
+  'public/data/statistics/dentists.json',
+  'public/data/statistics/pharmacists.json',
 ];
 
 test('統計データJSONが仕様の形式を満たす', async () => {
@@ -61,6 +65,24 @@ test('統計データJSONが仕様の形式を満たす', async () => {
         );
       }
     }
+  }
+});
+
+test('各データセットは年ごとに47都道府県分そろっている', async () => {
+  for (const path of DATA_FILES) {
+    const dataset = JSON.parse(await readFile(path, 'utf8'));
+    const byYear = new Map();
+    for (const obs of dataset.observations) {
+      if (!byYear.has(obs.year)) byYear.set(obs.year, new Set());
+      byYear.get(obs.year).add(obs.areaCode);
+    }
+    for (const [year, areas] of byYear) {
+      assert.equal(areas.size, 47, `${path}: ${year}年は47都道府県のはずです`);
+    }
+    // 出典とライセンスが空でないこと（出典表示の前提）
+    assert.ok(dataset.publisher.length > 0, `${path}: publisher が空です`);
+    assert.ok(dataset.license.length > 0, `${path}: license が空です`);
+    assert.ok(dataset.sourceUrl.startsWith('https://'), `${path}: sourceUrl が不正です`);
   }
 });
 

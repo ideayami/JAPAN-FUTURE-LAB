@@ -1,0 +1,9319 @@
+{
+  "datasetId": "dentists-prefecture",
+  "datasetName": "都道府県別歯科医師数",
+  "category": "医療福祉",
+  "publisher": "総務省統計局（統計ダッシュボード）",
+  "sourceUrl": "https://dashboard.e-stat.go.jp/",
+  "license": "公共データ利用規約（第1.0版）（PDL1.0）",
+  "retrievedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "description": "統計ダッシュボード（https://dashboard.e-stat.go.jp/）を加工してJAPAN FUTURE LABが作成。系列コード: 1505050000000010000（歯科医師数）。出典統計: 医師・歯科医師・薬剤師統計。医師・歯科医師・薬剤師統計による歯科医師数です。値がない年は「データなし」と表示し、0とは扱いません。更新日は本ファイルの作成日です。このサービスは、統計ダッシュボードのAPI機能を使用していますが、サービスの内容は総務省統計局によって保証されたものではありません。",
+  "observations": [
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 2381,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 453,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 657,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 1019,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 385,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 417,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 838,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 934,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 726,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 700,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 2044,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 2322,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 10093,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 3718,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 1272,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 386,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 450,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 249,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 399,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 1038,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 970,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 1431,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 3255,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 667,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 327,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 1168,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 4689,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 2416,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 486,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 536,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 254,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 302,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 927,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 1406,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 695,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 415,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 433,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 601,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 298,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 2939,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 385,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 725,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 659,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 582,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 411,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 636,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1982,
+      "indicator": "歯科医師数",
+      "value": 268,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 2672,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 501,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 720,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 1102,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 415,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 447,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 875,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 1085,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 808,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 770,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 2332,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 2636,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 10698,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 4057,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 1398,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 413,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 484,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 276,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 419,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 1155,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 1037,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 1545,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 3426,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 718,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 365,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 1237,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 5021,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 2593,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 573,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 563,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 266,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 307,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 1024,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 1451,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 717,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 484,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 439,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 643,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 327,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 3105,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 412,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 813,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 679,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 602,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 435,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 731,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1984,
+      "indicator": "歯科医師数",
+      "value": 369,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 2874,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 548,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 776,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 1160,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 428,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 477,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 932,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 1174,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 898,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 797,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 2546,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 2831,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 11227,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 4236,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 1483,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 448,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 499,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 289,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 472,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 1172,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 1122,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 1709,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 3587,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 785,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 409,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 1286,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 5274,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 2638,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 585,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 595,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 274,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 327,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 1150,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 1499,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 760,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 503,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 463,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 698,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 326,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 3211,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 430,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 869,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 740,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 616,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 478,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 805,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1986,
+      "indicator": "歯科医師数",
+      "value": 391,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 3156,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 569,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 815,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 1229,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 479,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 499,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 1013,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 1230,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 955,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 833,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 2766,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 3054,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 11764,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 4522,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 1560,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 477,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 499,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 297,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 475,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 1217,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 1163,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 1802,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 3702,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 831,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 425,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 1329,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 5461,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 2738,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 643,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 617,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 280,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 331,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 1237,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 1623,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 801,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 537,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 491,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 731,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 374,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 3325,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 449,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 937,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 802,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 638,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 521,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 884,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1988,
+      "indicator": "歯科医師数",
+      "value": 491,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 3339,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 614,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 878,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 1290,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 517,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 525,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 1034,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 1326,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 1012,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 924,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 2954,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 3246,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 12175,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 4827,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 1735,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 495,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 521,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 313,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 486,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 1256,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 1161,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 1928,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 3842,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 851,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 458,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 1356,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 5691,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 2862,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 653,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 619,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 292,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 340,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 1289,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 1803,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 811,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 594,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 507,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 750,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 389,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 3452,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 471,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 981,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 814,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 660,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 551,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 937,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1990,
+      "indicator": "歯科医師数",
+      "value": 499,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 3573,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 634,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 890,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 1320,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 552,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 552,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 1066,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 1398,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 1066,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 995,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 3189,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 3524,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 12565,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 4923,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 1808,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 499,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 540,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 328,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 490,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 1311,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 1241,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 1977,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 4039,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 876,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 493,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 1402,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 5965,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 2944,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 677,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 647,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 303,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 343,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 1345,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 1865,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 839,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 657,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 510,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 787,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 409,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 3673,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 491,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 1026,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 911,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 663,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 556,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 1009,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1992,
+      "indicator": "歯科医師数",
+      "value": 545,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 3874,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 681,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 931,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 1392,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 571,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 562,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 1120,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 1434,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 1151,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 1019,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 3361,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 3644,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 13107,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 5482,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 1877,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 516,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 571,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 348,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 504,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 1404,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 1217,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 2032,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 4260,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 931,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 542,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 1453,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 5772,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 2948,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 749,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 662,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 322,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 360,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 1416,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 1951,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 861,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 704,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 532,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 780,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 424,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 4068,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 505,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 1107,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 974,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 672,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 591,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 1079,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1994,
+      "indicator": "歯科医師数",
+      "value": 594,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 3987,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 708,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 971,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 1477,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 598,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 590,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 1180,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 1494,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 1148,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 1074,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 3688,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 3902,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 14043,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 5670,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 1933,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 544,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 613,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 350,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 526,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 1435,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 1303,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 2070,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 4472,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 990,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 580,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 1532,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 6554,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 3199,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 769,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 677,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 335,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 359,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 1461,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 1965,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 854,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 733,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 537,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 805,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 448,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 4308,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 515,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 1105,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 1011,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 665,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 605,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 1106,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1996,
+      "indicator": "歯科医師数",
+      "value": 629,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 4077,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 730,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 962,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 1559,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 602,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 595,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 1243,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 1552,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 1183,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 1133,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 3723,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 3970,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 14291,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 5864,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 2003,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 567,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 627,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 361,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 549,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 1428,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 1357,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 2068,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 4562,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 1034,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 631,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 1553,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 6877,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 3292,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 789,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 677,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 351,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 361,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 1487,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 2110,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 871,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 747,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 577,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 822,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 453,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 4549,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 520,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 1122,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 1050,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 695,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 635,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 1179,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 1998,
+      "indicator": "歯科医師数",
+      "value": 673,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 4240,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 717,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 983,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 1645,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 619,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 627,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 1314,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 1637,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 1232,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 1162,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 3970,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 4067,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 14759,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 6159,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 2025,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 583,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 590,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 367,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 563,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 1413,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 1357,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 2230,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 4703,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 1045,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 681,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 1630,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 6973,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 3392,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 839,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 706,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 350,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 382,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 1524,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 2152,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 894,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 775,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 605,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 833,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 446,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 4668,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 514,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 1141,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 1108,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 691,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 655,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 1182,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2000,
+      "indicator": "歯科医師数",
+      "value": 709,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 4304,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 758,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 1003,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 1665,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 622,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 633,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 1299,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 1684,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 1277,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 1219,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 4259,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 4350,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 15055,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 6254,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 2040,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 599,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 603,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 382,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 572,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 1509,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 1406,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 2282,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 4810,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 1045,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 666,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 1635,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 7124,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 3443,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 815,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 711,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 355,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 390,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 1560,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 2184,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 901,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 769,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 592,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 858,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 464,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 4730,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 525,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 1086,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 1152,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 705,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 663,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 1196,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2002,
+      "indicator": "歯科医師数",
+      "value": 720,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 4325,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 757,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 915,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 1697,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 636,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 658,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 1337,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 1746,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 1282,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 1251,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 4445,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 4489,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 15331,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 6465,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 2040,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 623,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 628,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 383,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 574,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 1527,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 1430,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 2227,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 4961,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 1028,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 752,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 1720,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 7283,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 3583,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 867,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 731,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 360,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 397,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 1601,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 2299,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 914,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 779,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 614,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 868,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 459,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 4885,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 548,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 1189,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 1202,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 731,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 679,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 1210,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2004,
+      "indicator": "歯科医師数",
+      "value": 771,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 4363,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 777,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 1001,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 1752,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 650,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 654,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 1423,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 1755,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 1330,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 1251,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 4637,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 4695,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 15260,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 6758,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 2063,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 637,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 626,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 387,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 536,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 1597,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 1450,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 2191,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 4978,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 1104,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 775,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 1763,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 7617,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 3708,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 867,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 722,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 361,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 398,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 1605,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 2322,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 930,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 819,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 652,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 899,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 473,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 5007,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 584,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 1168,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 1250,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 759,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 670,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 1219,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2006,
+      "indicator": "歯科医師数",
+      "value": 755,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 4409,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 789,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 1026,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 1745,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 637,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 672,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 1423,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 1853,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 1311,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 1329,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 4812,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 4930,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 15620,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 6869,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 2111,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 648,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 638,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 407,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 547,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 1642,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 1533,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 2330,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 5189,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 1136,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 776,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 1803,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 7668,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 3747,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 924,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 726,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 368,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 400,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 1672,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 2337,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 960,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 813,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 685,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 924,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 481,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 5018,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 601,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 1198,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 1256,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 741,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 702,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 1218,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2008,
+      "indicator": "歯科医師数",
+      "value": 802,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 4457,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 781,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 1046,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 1823,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 632,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 671,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 1433,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 1855,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 1320,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 1362,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 5055,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 4951,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 16054,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 7057,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 2144,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 651,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 667,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 415,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 562,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 1622,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 1596,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 2274,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 5363,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 1118,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 807,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 1830,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 7863,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 3866,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 910,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 727,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 377,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 406,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 1686,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 2395,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 954,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 813,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 688,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 925,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 484,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 5235,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 616,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 1215,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 1268,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 756,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 715,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 1267,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2010,
+      "indicator": "歯科医師数",
+      "value": 864,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 4469,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 787,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 1031,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 1845,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 629,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 689,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 1326,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 1934,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 1315,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 1397,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 5064,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 5115,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 16045,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 7126,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 2108,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 630,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 668,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 426,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 579,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 1621,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 1640,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 2310,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 5550,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 1150,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 799,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 1861,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 7723,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 3868,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 918,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 732,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 367,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 409,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 1735,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 2448,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 968,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 822,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 734,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 950,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 507,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 5432,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 605,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 1213,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 1341,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 776,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 722,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 1303,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2012,
+      "indicator": "歯科医師数",
+      "value": 864,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 4483,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 780,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 1031,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 1858,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 621,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 696,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 1394,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 1944,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 1319,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 1408,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 5177,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 5143,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 16395,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 7414,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 2093,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 623,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 704,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 421,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 599,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 1619,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 1651,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 2319,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 5581,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 1182,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 801,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 1898,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 7784,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 3945,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 938,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 737,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 368,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 412,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 1715,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 2518,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 961,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 826,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 726,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 949,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 518,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 5555,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 631,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 1224,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 1381,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 762,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 730,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 1294,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2014,
+      "indicator": "歯科医師数",
+      "value": 844,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 4440,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 762,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 1029,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 1918,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 627,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 689,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 1377,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 1934,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 1379,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 1420,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 5293,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 5180,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 16639,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 7298,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 2086,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 649,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 696,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 434,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 597,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 1639,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 1682,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 2366,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 5683,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 1182,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 806,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 1911,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 7850,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 3907,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 925,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 733,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 359,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 419,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 1752,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 2510,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 979,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 818,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 730,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 961,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 520,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 5477,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 617,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 1216,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 1373,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 756,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 717,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 1340,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2016,
+      "indicator": "歯科医師数",
+      "value": 858,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 4419,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 740,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 1005,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 1893,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 639,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 683,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 1388,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 1954,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 1354,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 1414,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 5358,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 5153,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 16597,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 7365,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 2059,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 653,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 710,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 445,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 608,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 1660,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 1706,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 2446,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 5738,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 1176,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 794,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 1930,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 7865,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 4007,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 911,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 720,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 357,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 401,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 1778,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 2578,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 976,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 841,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 724,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 933,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 528,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 5591,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 592,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 1192,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 1350,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 754,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 737,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 1323,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2018,
+      "indicator": "歯科医師数",
+      "value": 863,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 4418,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 735,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 1016,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 1896,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 619,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 678,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 1405,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 1979,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 1387,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 1421,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 5575,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 5221,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 17245,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 7605,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 2076,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 650,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 739,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 465,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 592,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 1658,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 1735,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 2376,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 6159,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 1180,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 838,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 1973,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 8184,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 4141,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 957,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 727,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 369,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 409,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 1807,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 2612,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 991,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 849,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 739,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 943,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 497,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 5672,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 617,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 1203,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 1377,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 740,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 731,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 1352,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2020,
+      "indicator": "歯科医師数",
+      "value": 885,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 4302,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 715,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 965,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 1921,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 600,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 691,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 1398,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 1918,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 1373,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 1344,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 5410,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 4953,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 16890,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 7314,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 2002,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 635,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 734,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 446,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 600,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 1654,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 1717,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 2371,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 6063,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 1138,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 828,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 1965,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 7954,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 4145,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 949,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 698,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 383,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 398,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 1764,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 2508,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 951,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 833,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 703,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 919,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 459,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 5703,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 619,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 1232,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 1367,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 737,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 734,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 1375,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2022,
+      "indicator": "歯科医師数",
+      "value": 889,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 4138,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 692,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 968,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 1899,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 584,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 667,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 1361,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 1807,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 1321,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 1356,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 5180,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 4595,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 17182,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 7619,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 1989,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 632,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 707,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 421,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 610,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 1618,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 1681,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 2360,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 6097,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 1131,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 833,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 1894,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 7671,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 4188,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 963,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 692,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 372,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 375,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 1763,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 2551,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 949,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 770,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 696,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 907,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 450,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 5443,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 595,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 1181,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 1182,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 695,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 636,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 1356,
+      "unit": "人",
+      "status": "actual"
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "year": 2024,
+      "indicator": "歯科医師数",
+      "value": 875,
+      "unit": "人",
+      "status": "actual"
+    }
+  ]
+}

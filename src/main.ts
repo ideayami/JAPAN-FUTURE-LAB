@@ -28,11 +28,11 @@ app.innerHTML = `
       <div class="hero-links">
         <a class="card-link" href="#map">
           <strong>日本地図</strong>
-          <span>都道府県別の人口・高齢化率など20指標の実データを見る</span>
+          <span id="hero-map-count">都道府県別の人口・高齢化率などの実データを見る</span>
         </a>
         <a class="card-link" href="#statistics">
           <strong>統計データ</strong>
-          <span>人口・世帯・教育・安全・医療福祉など20指標・28,482件の実データを見る</span>
+          <span id="hero-statistics-count">人口・世帯・教育・安全・医療福祉などの実データを見る</span>
         </a>
         <a class="card-link" href="#simulation">
           <strong>シミュレーション</strong>
@@ -91,23 +91,54 @@ const DATASET_FILES = [
   './data/statistics/penal-code-offenses.json',
   './data/statistics/public-assistance-elderly.json',
   './data/statistics/employees.json',
+  './data/statistics/junior-high-schools.json',
+  './data/statistics/high-schools.json',
+  './data/statistics/dentists.json',
+  './data/statistics/pharmacists.json',
 ];
 
 async function loadStatistics(): Promise<void> {
   const container = document.querySelector<HTMLDivElement>('#statistics-root');
   if (!container) return;
 
-  const datasets: Dataset[] = [];
-  const failures: string[] = [];
-  for (const path of DATASET_FILES) {
-    try {
+  // 全データセットを並行して読み込む。順序は DATASET_FILES の順に保つ。
+  const results = await Promise.allSettled(
+    DATASET_FILES.map(async (path) => {
       const response = await fetch(path);
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      datasets.push((await response.json()) as Dataset);
-    } catch (error) {
+      return (await response.json()) as Dataset;
+    }),
+  );
+  const datasets: Dataset[] = [];
+  const failures: string[] = [];
+  results.forEach((result, index) => {
+    if (result.status === 'fulfilled') {
+      datasets.push(result.value);
+    } else {
       // 読み込み失敗を成功したことにせず、正直に表示する。
-      failures.push(`${path}: ${error instanceof Error ? error.message : String(error)}`);
+      const error: unknown = result.reason;
+      failures.push(
+        `${DATASET_FILES[index]}: ${error instanceof Error ? error.message : String(error)}`,
+      );
     }
+  });
+
+  // 入口カードの指標数・件数は、実際に読み込めたデータから表示する
+  // （固定文だとデータ追加のたびに古くなるため）。
+  const totalObservations = datasets.reduce(
+    (sum, dataset) => sum + dataset.observations.length,
+    0,
+  );
+  const mapCount = document.querySelector<HTMLSpanElement>('#hero-map-count');
+  if (mapCount && datasets.length > 0) {
+    mapCount.textContent = `都道府県別の人口・高齢化率など${datasets.length}指標の実データを見る`;
+  }
+  const statisticsCount =
+    document.querySelector<HTMLSpanElement>('#hero-statistics-count');
+  if (statisticsCount && datasets.length > 0) {
+    statisticsCount.textContent =
+      `人口・世帯・教育・安全・医療福祉など${datasets.length}指標・` +
+      `${totalObservations.toLocaleString('ja-JP')}件の実データを見る`;
   }
 
   if (datasets.length === 0) {

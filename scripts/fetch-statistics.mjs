@@ -222,6 +222,46 @@ const DATASETS = [
     namePattern: /^従業者数$/,
     note: '事業所の従業者数です。調査年以外の年は「データなし」と表示し、0とは扱いません。',
   },
+  {
+    file: 'junior-high-schools.json',
+    datasetId: 'junior-high-schools-prefecture',
+    datasetName: '都道府県別中学校数',
+    category: '教育',
+    indicatorLabel: '中学校数',
+    searchWord: '中学校',
+    namePattern: /^中学校数$/,
+    note: '学校基本調査による中学校数です。値がない年は「データなし」と表示し、0とは扱いません。',
+  },
+  {
+    file: 'high-schools.json',
+    datasetId: 'high-schools-prefecture',
+    datasetName: '都道府県別高等学校数',
+    category: '教育',
+    indicatorLabel: '高等学校数',
+    searchWord: '高等学校',
+    namePattern: /^高等学校数$/,
+    note: '学校基本調査による高等学校数です。値がない年は「データなし」と表示し、0とは扱いません。',
+  },
+  {
+    file: 'dentists.json',
+    datasetId: 'dentists-prefecture',
+    datasetName: '都道府県別歯科医師数',
+    category: '医療福祉',
+    indicatorLabel: '歯科医師数',
+    searchWord: '歯科医師',
+    namePattern: /^歯科医師数$/,
+    note: '医師・歯科医師・薬剤師統計による歯科医師数です。値がない年は「データなし」と表示し、0とは扱いません。',
+  },
+  {
+    file: 'pharmacists.json',
+    datasetId: 'pharmacists-prefecture',
+    datasetName: '都道府県別薬剤師数',
+    category: '医療福祉',
+    indicatorLabel: '薬剤師数',
+    searchWord: '薬剤師',
+    namePattern: /^薬剤師数$/,
+    note: '医師・歯科医師・薬剤師統計による薬剤師数です。値がない年は「データなし」と表示し、0とは扱いません。',
+  },
 ];
 
 const PREFECTURE_NAMES = [
@@ -438,8 +478,21 @@ async function main() {
   }).format(new Date());
   const currentYear = Number(today.slice(0, 4));
 
+  // 引数でファイル名を指定すると、そのデータセットだけを再取得する
+  // （例: node scripts/fetch-statistics.mjs dentists.json）。
+  // 指定がなければ全件を取得する。
+  const requested = process.argv.slice(2);
+  const targets = requested.length === 0
+    ? DATASETS
+    : DATASETS.filter((config) => requested.includes(config.file));
+  if (targets.length !== requested.length && requested.length > 0) {
+    const known = new Set(DATASETS.map((config) => config.file));
+    const unknown = requested.filter((file) => !known.has(file));
+    throw new Error(`未知のファイル名です: ${unknown.join(', ')}`);
+  }
+
   const candidatesByWord = new Map();
-  for (const config of DATASETS) {
+  for (const config of targets) {
     if (!candidatesByWord.has(config.searchWord)) {
       candidatesByWord.set(config.searchWord, await searchIndicators(config.searchWord));
     }
